@@ -1,15 +1,1913 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="refresh" content="0; url=cv_marcelo_giazzon_2026_pt.html" />
-  <title>Marcelo Giazzon</title>
+  <title>Marcelo Giazzon — Especialista GeneXus | Desenvolvedor Sênior</title>
+  <meta name="description" content="Currículo e Portfólio de Marcelo Giazzon. Especialista GeneXus com 25 anos de experiência em sistemas ERP, SaaS multi-tenant, faturamento eletrônico, migrações de KBs, extensibilidade e projetos open-source." />
+
+  <!-- Fontes modernas e legíveis (Plus Jakarta Sans, Inter & JetBrains Mono) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    window.location.replace("cv_marcelo_giazzon_2026_pt.html");
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a',
+            }
+          }
+        }
+      }
+    };
   </script>
+
+  <style>
+    body {
+      background-color: #f8fafc;
+      color: #0f172a;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card-surface {
+      background: #ffffff;
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      box-shadow: 0 1px 3px 0 rgba(15, 23, 42, 0.03), 0 1px 2px -1px rgba(15, 23, 42, 0.02);
+    }
+
+    /* Regras de impressão para gerar um PDF A4 limpo, compacto e sem quebras estranhas */
+    @page {
+      size: A4;
+      margin: 11mm 13mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-size: 9.5pt !important;
+        line-height: 1.4 !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      main {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+      main > section + section {
+        margin-top: 14pt !important;
+      }
+      .card-surface {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 12pt 14pt !important;
+        border-radius: 10pt !important;
+      }
+      h1 {
+        font-size: 20pt !important;
+      }
+      h2 {
+        font-size: 13pt !important;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      h3 {
+        font-size: 10.5pt !important;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .section-header {
+        margin-bottom: 6pt !important;
+        break-after: avoid;
+        page-break-after: avoid;
+      }
+      .print-avoid-break {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+      .print-grid-2 {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 8pt !important;
+      }
+      .print-exp-list > article + article {
+        margin-top: 10pt !important;
+      }
+      .portfolio-studio {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border: 1px solid #cbd5e1 !important;
+        padding: 12pt 14pt !important;
+      }
+      .portfolio-studio * {
+        color: #0f172a !important;
+      }
+      .studio-card {
+        background: #f8fafc !important;
+        border: 1px solid #cbd5e1 !important;
+        box-shadow: none !important;
+      }
+      footer {
+        margin-top: 12pt !important;
+        padding-top: 8pt !important;
+        padding-bottom: 0 !important;
+      }
+    }
+
+    /* Estilos específicos da seção ousada de Portfólio & Projetos */
+    .portfolio-studio {
+      background: radial-gradient(120% 100% at 0% 0%, #131c31 0%, #090d16 55%, #060911 100%);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      box-shadow: 0 25px 50px -12px rgba(9, 13, 22, 0.35);
+    }
+
+    .studio-card {
+      background: linear-gradient(180deg, rgba(30, 41, 59, 0.45) 0%, rgba(15, 23, 42, 0.72) 100%);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .studio-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(96, 165, 250, 0.45);
+      box-shadow: 0 20px 35px -15px rgba(2, 6, 23, 0.8), 0 0 0 1px rgba(96, 165, 250, 0.15);
+    }
+
+    .studio-screen-grid {
+      background-image: linear-gradient(to right, rgba(148, 163, 184, 0.07) 1px, transparent 1px),
+                        linear-gradient(to bottom, rgba(148, 163, 184, 0.07) 1px, transparent 1px);
+      background-size: 20px 20px;
+    }
+
+    /* Transição suave para expandir/recolher o extra de portfólio */
+    .collapsible-wrapper {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.28s ease;
+    }
+    .collapsible-wrapper.is-open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .collapsible-inner {
+      overflow: hidden;
+    }
+
+    /* Estilo suave para o bilhete do Sereno */
+    .sereno-serif {
+      font-family: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    }
+    @keyframes gentleDrift {
+      0%, 100% { transform: translateY(0px); opacity: 0.78; }
+      50% { transform: translateY(-1.5px); opacity: 1; }
+    }
+    .sereno-loose {
+      animation: gentleDrift 5s ease-in-out infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sereno-loose { animation: none; }
+    }
+  </style>
 </head>
-<body>
-  <p><a href="cv_marcelo_giazzon_2026_pt.html">Abrir currículo de Marcelo Giazzon</a></p>
+<body class="selection:bg-brand-100 selection:text-brand-900">
+
+  <!-- Barra Superior Fixa -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80 no-print">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Identidade / Monograma -->
+      <a href="#top" class="flex items-center gap-3 group shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-brand-700 text-white font-display font-bold text-sm flex items-center justify-center shadow-sm group-hover:bg-brand-800 transition-colors">
+          MG
+        </div>
+        <div>
+          <span class="font-display font-bold text-slate-900 text-sm tracking-tight block leading-none">Marcelo Giazzon</span>
+          <span class="text-xs text-slate-500 mt-0.5 block" data-i18n="nav_role">Especialista GeneXus</span>
+        </div>
+      </a>
+
+      <!-- Navegação Rápida (Desktop) -->
+      <nav class="hidden lg:flex items-center gap-5 text-sm font-medium text-slate-600 whitespace-nowrap">
+        <a href="#sobre" class="hover:text-slate-900 transition-colors" data-i18n="nav_about">Perfil</a>
+        <a href="#experiencia" class="hover:text-slate-900 transition-colors" data-i18n="nav_exp">Experiência</a>
+        <a href="#genexus" class="hover:text-slate-900 transition-colors" data-i18n="nav_gx">Destaque GX</a>
+        <a href="#formacao" class="hover:text-slate-900 transition-colors" data-i18n="nav_edu">Formação</a>
+        <a href="#projetos" onclick="expandPortfolioSection()" class="hover:text-slate-900 transition-colors font-semibold text-brand-700" data-i18n="nav_gh">Portfólio</a>
+      </nav>
+
+      <!-- Controles de Idioma e PDF -->
+      <div class="flex items-center gap-2 shrink-0">
+        <!-- Seletor de Idioma -->
+        <div class="inline-flex items-center p-0.5 rounded-lg bg-slate-100 border border-slate-200/80" role="group" aria-label="Selecionar idioma">
+          <button type="button" onclick="setLanguage('pt')" data-lang-btn="pt" class="lang-btn px-2 py-1 text-xs font-semibold rounded-md transition-all bg-white text-slate-900 shadow-sm">
+            PT
+          </button>
+          <button type="button" onclick="setLanguage('es')" data-lang-btn="es" class="lang-btn px-2 py-1 text-xs font-semibold rounded-md transition-all text-slate-600 hover:text-slate-900">
+            ES
+          </button>
+          <button type="button" onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2 py-1 text-xs font-semibold rounded-md transition-all text-slate-600 hover:text-slate-900">
+            EN
+          </button>
+        </div>
+
+        <!-- Botão Exportar / Imprimir PDF -->
+        <button type="button" onclick="window.print()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 text-xs font-semibold transition-colors shadow-2xs" title="Salvar ou imprimir em PDF">
+          <svg width="14" height="14" class="w-3.5 h-3.5 text-slate-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z" />
+          </svg>
+          <span>PDF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main id="top" class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 pb-10 sm:pt-6 sm:pb-12 space-y-10">
+
+    <!-- 1. HERO / PROPOSTA DE VALOR -->
+    <section id="sobre" class="card-surface rounded-3xl p-5 sm:p-8 print-avoid-break space-y-5">
+      <div class="max-w-3xl space-y-4">
+        <!-- Linha de Disponibilidade e Localização -->
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-slate-500">
+          <span class="inline-flex items-center gap-2 font-medium text-slate-700">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            <span data-i18n="hero_availability">Disponível para atuação híbrida (Caxias do Sul) ou remota • MEI, CLT ou PJ</span>
+          </span>
+          <span class="text-slate-300 hidden sm:inline">•</span>
+          <span class="inline-flex items-center gap-1">
+            <svg width="14" height="14" class="w-3.5 h-3.5 text-slate-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span data-i18n="hero_location">Caxias do Sul, RS • Brasil</span>
+          </span>
+        </div>
+
+        <!-- Nome e Título Consistente -->
+        <div>
+          <h1 class="font-display text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight leading-tight">
+            Marcelo Giazzon
+          </h1>
+          <p class="mt-1.5 text-base sm:text-lg font-medium text-slate-600" data-i18n="hero_subtitle">
+            Especialista GeneXus &amp; Desenvolvedor Sênior • ERP, SaaS &amp; Extensibilidade
+          </p>
+        </div>
+
+        <!-- Resumo Orientado a Valor -->
+        <div class="space-y-3 text-slate-600 text-[15px] leading-relaxed">
+          <p data-i18n="hero_p1">
+            Desenvolvo sistemas corporativos no ecossistema GeneXus há 25 anos. Construí a base da minha carreira em Caxias do Sul atuando em ERPs para indústria, cooperativas e transporte, expandindo posteriormente minha experiência para sistemas financeiros, comércio exterior e logística.
+          </p>
+          <p data-i18n="hero_p2">
+            Na última década atuando no Uruguai, especializei-me em extensibilidade avançada (Patterns, User Controls e External Objects em Java), migrações entre versões, faturamento eletrônico (e-Factura) e arquiteturas SaaS multi-tenant, integrando soluções técnicas específicas a grandes sistemas empresariais. Atuo como apoio técnico para resolver gargalos complexos que travam equipes.
+          </p>
+        </div>
+      </div>
+
+      <!-- Contatos Diretos em uma única linha (ícone + 1 palavra em telas menores) -->
+      <div class="pt-1 flex flex-nowrap items-center gap-2 sm:gap-2.5">
+        <a id="whatsapp-link" href="https://wa.me/555496581012" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100/80 text-emerald-900 border border-emerald-200/80 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap shrink-0" title="+55 (54) 9658-1012">
+          <svg width="16" height="16" class="w-4 h-4 text-emerald-600 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zM12 2C6.477 2 2 6.477 2 12c0 1.89.525 3.66 1.438 5.168L2 22l4.978-1.418A9.955 9.955 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2z"/>
+          </svg>
+          <span class="md:hidden print:hidden">Whats</span>
+          <span id="whatsapp-display" class="hidden md:inline print:inline">+55 (54) 9658-1012</span>
+        </a>
+
+        <a href="mailto:marcelo.giazzon@gmail.com" onclick="copyEmail()" class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-2 rounded-xl bg-slate-100 hover:bg-slate-200/70 text-slate-700 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap shrink-0" title="marcelo.giazzon@gmail.com — Clique para enviar ou copiar">
+          <svg width="14" height="14" class="w-3.5 h-3.5 text-slate-500 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+          <span class="md:hidden print:hidden">E-mail</span>
+          <span class="hidden md:inline print:inline">marcelo.giazzon@gmail.com</span>
+        </a>
+
+        <a href="https://github.com/MarceloGiazzon" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-2 rounded-xl bg-white hover:bg-slate-50 text-slate-700 border border-slate-200 text-xs lg:text-sm font-medium transition-colors whitespace-nowrap shrink-0" title="github.com/MarceloGiazzon">
+          <svg width="14" height="14" class="w-3.5 h-3.5 text-slate-700 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+          </svg>
+          <span class="md:hidden print:hidden">GitHub</span>
+          <span class="hidden md:inline print:inline">github.com/MarceloGiazzon</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. EXPERIÊNCIA PROFISSIONAL -->
+    <section id="experiencia" class="space-y-5">
+      <div class="section-header">
+        <h2 class="font-display text-2xl font-bold text-slate-900 tracking-tight" data-i18n="exp_title">Experiência Profissional</h2>
+        <p class="text-sm text-slate-500 mt-1" data-i18n="exp_subtitle">Evolução de desenvolvedor ERP a especialista em extensibilidade, migrações e gargalos críticos no ecossistema GeneXus.</p>
+      </div>
+
+      <div class="print-exp-list space-y-4">
+        <!-- PuntoExe -->
+        <article class="card-surface rounded-2xl p-5 sm:p-6 print-avoid-break">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="font-display text-base sm:text-lg font-bold text-slate-900">PuntoExe Consultores</h3>
+            <span class="text-xs font-semibold text-brand-700 bg-brand-50 px-2.5 py-0.5 rounded-full w-fit">2015 – 2026</span>
+          </div>
+          <p class="text-xs font-medium text-slate-500 mt-1" data-i18n="exp1_sub">Montevidéu, Uruguai / Remoto • Especialista GeneXus &amp; Extensibilidade</p>
+          <p class="text-sm text-slate-600 leading-relaxed mt-3" data-i18n="exp1_intro">
+            Atuação sênior em consultoria referência no ecossistema GeneXus no Uruguai, liderando entregas técnicas críticas e sustentação evolutiva em quatro frentes:
+          </p>
+
+          <ul class="mt-3 space-y-2 text-sm text-slate-600 leading-relaxed">
+            <li class="flex items-start gap-2.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-600 mt-2 shrink-0"></span>
+              <span data-i18n="exp1_li1"><strong class="font-semibold text-slate-800">Faturamento Eletrônico &amp; SaaS:</strong> evolução de plataformas multi-tenant e conformidade fiscal em produção no Uruguai.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-600 mt-2 shrink-0"></span>
+              <span data-i18n="exp1_li2"><strong class="font-semibold text-slate-800">Extensibilidade Web &amp; Mobile:</strong> componentes sob medida para superar limitações nativas do gerador.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-600 mt-2 shrink-0"></span>
+              <span data-i18n="exp1_li3"><strong class="font-semibold text-slate-800">Migrações de KBs Legadas:</strong> upgrades de sistemas corporativos para versões atuais do GeneXus preservando a operação em produção.</span>
+            </li>
+            <li class="flex items-start gap-2.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-brand-600 mt-2 shrink-0"></span>
+              <span data-i18n="exp1_li4"><strong class="font-semibold text-slate-800">Outsourcing Técnico:</strong> apoio direto a equipes de clientes para destravar integrações sensíveis e gargalos críticos de performance.</span>
+            </li>
+          </ul>
+
+          <div class="mt-3.5 pt-3 border-t border-slate-100 no-print">
+            <a href="#genexus" class="inline-flex items-center gap-1 text-xs font-semibold text-brand-700 hover:text-brand-800 transition-colors" data-i18n="exp1_more_link">
+              Ver detalhamento técnico e componentes em Realizações com GeneXus ↓
+            </a>
+          </div>
+        </article>
+
+        <!-- GX2 -->
+        <article class="card-surface rounded-2xl p-5 sm:p-6 print-avoid-break">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="font-display text-base sm:text-lg font-bold text-slate-900">GX2 Tecnologia</h3>
+            <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded-full w-fit">2013 – 2014</span>
+          </div>
+          <p class="text-xs font-medium text-slate-500 mt-1" data-i18n="exp2_sub">Porto Alegre, RS • Desenvolvedor GeneXus</p>
+          <p class="text-sm text-slate-600 leading-relaxed mt-2.5" data-i18n="exp2_desc">
+            Desenvolvimento, evolução e sustentação de sistemas ERP voltados ao comércio exterior, integrando rotinas aduaneiras, regulatórias e logísticas.
+          </p>
+        </article>
+
+        <!-- WmsOffice -->
+        <article class="card-surface rounded-2xl p-5 sm:p-6 print-avoid-break">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="font-display text-base sm:text-lg font-bold text-slate-900">WmsOffice.com</h3>
+            <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded-full w-fit">2012 – 2013</span>
+          </div>
+          <p class="text-xs font-medium text-slate-500 mt-1" data-i18n="exp3_sub">São Paulo, SP • Desenvolvedor Sênior GeneXus</p>
+          <p class="text-sm text-slate-600 leading-relaxed mt-2.5" data-i18n="exp3_desc">
+            Concepção e desenvolvimento de sistema WMS (Warehouse Management System) para gestão de armazéns, endereçamento, picking, inventário e rastreabilidade logística.
+          </p>
+        </article>
+
+        <!-- Agiplan -->
+        <article class="card-surface rounded-2xl p-5 sm:p-6 print-avoid-break">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <h3 class="font-display text-base sm:text-lg font-bold text-slate-900">Agiplan Serviços Financeiros</h3>
+            <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded-full w-fit">2011</span>
+          </div>
+          <p class="text-xs font-medium text-slate-500 mt-1" data-i18n="exp4_sub">Porto Alegre, RS • Analista Desenvolvedor GeneXus</p>
+          <p class="text-sm text-slate-600 leading-relaxed mt-2.5" data-i18n="exp4_desc">
+            Análise e desenvolvimento de sistemas corporativos no setor financeiro e de crédito, atuando em fluxos transacionais de missão crítica.
+          </p>
+        </article>
+
+        <!-- Sil Sistemas -->
+        <article class="card-surface rounded-2xl p-5 sm:p-6 print-avoid-break">
+          <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+            <div class="flex flex-wrap items-center gap-2">
+              <h3 class="font-display text-base sm:text-lg font-bold text-slate-900">Sil Sistemas e Informática</h3>
+              <span class="text-[11px] font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/70 px-2 py-0.5 rounded-full" data-i18n="exp5_badge">9 anos de casa</span>
+            </div>
+            <span class="text-xs font-semibold text-slate-600 bg-slate-100 px-2.5 py-0.5 rounded-full w-fit">2001 – 2009</span>
+          </div>
+          <p class="text-xs font-medium text-slate-500 mt-1" data-i18n="exp5_sub">Caxias do Sul, RS • Desenvolvedor GeneXus (ERP Corporativo)</p>
+          <p class="text-sm text-slate-600 leading-relaxed mt-2.5" data-i18n="exp5_desc">
+            Nove anos construindo e evoluindo ERPs para indústrias, cooperativas e empresas de transporte de cargas e passageiros na Serra Gaúcha, com base sólida em regras de negócio, processos fiscais, faturamento e estoque.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. REALIZAÇÕES COM GENEXUS -->
+    <section id="genexus" class="space-y-5">
+      <div class="section-header">
+        <h2 class="font-display text-2xl font-bold text-slate-900 tracking-tight" data-i18n="gx_title">Realizações com GeneXus</h2>
+        <p class="text-sm text-slate-500 mt-1" data-i18n="gx_subtitle">Detalhamento técnico das migrações, consultoria em pontos críticos, módulos e componentes entregues em produção.</p>
+      </div>
+
+      <div class="print-grid-2 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <article class="card-surface rounded-2xl p-5 sm:p-6 space-y-2.5 print-avoid-break">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-700" data-i18n="gx5_cat">Migrações &amp; Evolução</span>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600" data-i18n="gx5_tag">Upgrade &amp; Legado</span>
+          </div>
+          <h3 class="font-display text-base font-bold text-slate-900" data-i18n="gx5_title">Migrações para Versões Recentes do GeneXus</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="gx5_desc">
+            Ampla experiência conduzindo migrações de Knowledge Bases legadas para versões atuais do GeneXus, tratando quebras de compatibilidade, atualização de Patterns e User Controls, revisão de geradores, bancos de dados e continuidade operacional em produção.
+          </p>
+        </article>
+
+        <article class="card-surface rounded-2xl p-5 sm:p-6 space-y-2.5 print-avoid-break">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-700" data-i18n="gx6_cat">Outsourcing &amp; Consultoria</span>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600" data-i18n="gx6_tag">Missão Crítica</span>
+          </div>
+          <h3 class="font-display text-base font-bold text-slate-900" data-i18n="gx6_title">Apoio Especializado em Pontos Críticos &amp; Complexos</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="gx6_desc">
+            Atuação recorrente em modelo de outsourcing técnico para equipes de terceiros, destravando gargalos complexos, integrações sensíveis, problemas de arquitetura/performance e entregas estratégicas que exigem domínio profundo da plataforma GeneXus.
+          </p>
+        </article>
+
+        <article class="card-surface rounded-2xl p-5 sm:p-6 space-y-2.5 print-avoid-break">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-700" data-i18n="gx2_cat">Módulos GeneXus</span>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">Fiscal &amp; SaaS</span>
+          </div>
+          <h3 class="font-display text-base font-bold text-slate-900" data-i18n="gx2_title">Faturamento Eletrônico, Autenticação &amp; Mensageria</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="gx2_desc">
+            Arquitetura e manutenção de módulos reutilizáveis em GeneXus: Conector DGI e Intercâmbio entre Emissores (e-Factura), OAuth Consumer &amp; Service, Cloud Tasks assíncronas, integração com WhatsApp Business API e Synchronize KB by Hash.
+          </p>
+        </article>
+
+        <article class="card-surface rounded-2xl p-5 sm:p-6 space-y-2.5 print-avoid-break">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-700">User Controls Web</span>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600">UI &amp; ERP</span>
+          </div>
+          <h3 class="font-display text-base font-bold text-slate-900" data-i18n="gx3_title">Componentes de Interface &amp; Grids Corporativos</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="gx3_desc">
+            Criação de mais de 15 User Controls customizados e extensão de <code class="text-xs bg-slate-100 px-1 py-0.5 rounded">gxgral.js</code>: Grid Fixed Columns/Title, Grid Paging, Point of Sale (PDV), Smart Menus, Input Auto Complete, Camera Scan, Screenshotter, User Tree e Responsive Layout.
+          </p>
+        </article>
+
+        <article class="card-surface rounded-2xl p-5 sm:p-6 space-y-2.5 print-avoid-break">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-700">External Objects</span>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600" data-i18n="gx1_tag">Segurança &amp; Core</span>
+          </div>
+          <h3 class="font-display text-base font-bold text-slate-900" data-i18n="gx1_title">Criptografia, Assinatura Digital &amp; Integrações</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="gx1_desc">
+            Biblioteca de External Objects para estender o GeneXus em cenários críticos: SOAP mTLS, WS-Security Handler, XML Signature Utils, Certificate Utils, impressão direta em PDF, geração de Machine Fingerprint, Thread Local Storage e WSDL estático.
+          </p>
+        </article>
+
+        <article class="card-surface rounded-2xl p-5 sm:p-6 space-y-2.5 print-avoid-break">
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brand-700">Smart Devices &amp; Android</span>
+            <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-slate-100 text-slate-600" data-i18n="gx4_tag">Mobilidade</span>
+          </div>
+          <h3 class="font-display text-base font-bold text-slate-900" data-i18n="gx4_title">Extensões Nativas Android &amp; Comunicação Bluetooth</h3>
+          <p class="text-sm text-slate-600 leading-relaxed" data-i18n="gx4_desc">
+            Desenvolvimento de extensões nativas Android integradas a aplicações GeneXus para operação em campo e logística: Bluetooth Print (impressoras térmicas), Bluetooth Serial &amp; Low Energy (BLE) Receiver e assinatura XML nativa em dispositivos móveis.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. FORMAÇÃO ACADÊMICA & IDIOMAS -->
+    <section id="formacao" class="grid grid-cols-1 lg:grid-cols-3 gap-6 print-avoid-break">
+      <!-- Formação (2 colunas) -->
+      <div class="lg:col-span-2 card-surface rounded-3xl p-6 sm:p-8 space-y-5">
+        <h2 class="font-display text-xl font-bold text-slate-900 tracking-tight" data-i18n="edu_title">Formação Acadêmica</h2>
+        <div class="grid grid-cols-1 gap-3.5">
+          <div class="p-4 rounded-2xl bg-slate-50/80 border border-slate-200/60">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500" data-i18n="edu2_tag">Graduação</span>
+            <h3 class="font-display text-sm font-bold text-slate-900 mt-1" data-i18n="edu2_title">Comunicação Social — Publicidade e Propaganda</h3>
+            <p class="text-xs text-slate-500 mt-1">UCS — Universidade de Caxias do Sul</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50/80 border border-slate-200/60">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700" data-i18n="edu3_tag">Formação Técnica</span>
+            <h3 class="font-display text-sm font-bold text-slate-900 mt-1" data-i18n="edu3_title">Técnico em Desenvolvimento de Sistemas</h3>
+            <p class="text-xs text-slate-500 mt-1">CETEC / UCS — Centro de Tecnologia da Univ. de Caxias do Sul</p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50/80 border border-slate-200/60">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500" data-i18n="edu4_tag">Intercâmbio &amp; Idiomas</span>
+            <h3 class="font-display text-sm font-bold text-slate-900 mt-1" data-i18n="edu4_title">Curso Intensivo de Língua Inglesa</h3>
+            <p class="text-xs text-slate-500 mt-1">Dublin Cultural Institute — Irlanda</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Idiomas & Modalidade de Trabalho (1 coluna) -->
+      <div class="card-surface rounded-3xl p-6 sm:p-8 flex flex-col justify-between space-y-6">
+        <div class="space-y-4">
+          <h2 class="font-display text-xl font-bold text-slate-900 tracking-tight" data-i18n="lang_title">Idiomas</h2>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-center justify-between pb-2.5 border-b border-slate-100">
+              <span class="font-semibold text-slate-800" data-i18n="lang_pt">Português</span>
+              <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700" data-i18n="lang_pt_level">Nativo</span>
+            </li>
+            <li class="flex items-center justify-between pb-2.5 border-b border-slate-100">
+              <span class="font-semibold text-slate-800" data-i18n="lang_es">Espanhol</span>
+              <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-brand-50 text-brand-700" data-i18n="lang_es_level">Fluente (10+ anos no Uruguai)</span>
+            </li>
+            <li class="flex items-center justify-between">
+              <span class="font-semibold text-slate-800" data-i18n="lang_en">Inglês</span>
+              <span class="text-xs font-medium px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-700" data-i18n="lang_en_level">Avançado / Técnico</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-brand-50/70 border border-brand-100 space-y-1.5">
+          <div class="text-xs font-bold uppercase tracking-wider text-brand-700" data-i18n="avail_box_title">Disponibilidade</div>
+          <p class="text-xs text-slate-700 leading-relaxed" data-i18n="avail_box_desc">
+            Atuação híbrida em Caxias do Sul / Serra Gaúcha, ou 100% Remoto para projetos no Brasil e exterior (MEI, CLT ou PJ).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXTRA (NO FINAL DO CURRÍCULO, COLAPSÁVEL / EXPANSÍVEL): PORTFÓLIO & PROJETOS AUTORAIS -->
+    <section id="projetos" class="portfolio-studio rounded-[2rem] p-6 sm:p-8 lg:p-10 text-slate-100 relative overflow-hidden">
+      <!-- Luzes ambientes sutis -->
+      <div class="pointer-events-none absolute -top-28 -right-28 w-80 h-80 rounded-full bg-blue-500/10 blur-3xl no-print"></div>
+      <div class="pointer-events-none absolute -bottom-32 -left-24 w-80 h-80 rounded-full bg-emerald-500/10 blur-3xl no-print"></div>
+
+      <div class="relative z-10">
+        <!-- Cabeçalho Sempre Visível + Botão Expandir / Recolher -->
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+          <div class="max-w-2xl space-y-2.5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-800/80 border border-slate-700/80 text-[11px] font-semibold uppercase tracking-widest text-blue-300">
+              <span class="w-1.5 h-1.5 rounded-full bg-blue-400"></span>
+              <span data-i18n="port_eyebrow">Projetos Open Source Autorais</span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-white tracking-tight" data-i18n="port_title">
+              Ferramentas, Simuladores e Protótipos
+            </h2>
+            <p class="text-sm text-slate-300 leading-relaxed" data-i18n="port_collapsed_desc">
+              Projetos autorais e open-source que demonstram flexibilidade técnica e interesses multifacetados — de plataformas MDA (Model-Driven Architecture), dados sintéticos em Python e infraestrutura para agentes de IA em Rust/TypeScript a estatística causal, música e simulação logística.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 shrink-0 no-print">
+            <button type="button" id="portfolio-toggle-btn" onclick="togglePortfolioSection()" aria-expanded="false" aria-controls="portfolio-collapsible" class="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold shadow-lg shadow-blue-950/50 transition-all cursor-pointer">
+              <span id="portfolio-toggle-label" data-i18n="port_toggle_expand">Expandir Portfólio (8 projetos)</span>
+              <svg id="portfolio-toggle-icon" width="16" height="16" class="w-4 h-4 shrink-0 transition-transform duration-300" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Conteúdo Expansível (Colapsado por padrão para preservar a sobriedade do CV) -->
+        <div id="portfolio-collapsible" class="collapsible-wrapper">
+          <div class="collapsible-inner">
+            <div class="pt-8 mt-8 border-t border-slate-800/90 space-y-6">
+              <!-- Barra de Filtros + Link GitHub -->
+              <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 no-print">
+                <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filtrar projetos por faceta">
+                  <button type="button" onclick="filterProjects('all')" data-filter="all" class="facet-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all bg-blue-600 text-white shadow-sm">
+                    Todos (8)
+                  </button>
+                  <button type="button" onclick="filterProjects('engineering')" data-filter="engineering" class="facet-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all bg-slate-800/80 text-slate-300 hover:bg-slate-800 hover:text-white border border-slate-700/70">
+                    Programação &amp; Dados
+                  </button>
+                  <button type="button" onclick="filterProjects('ai')" data-filter="ai" class="facet-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all bg-slate-800/80 text-slate-300 hover:bg-slate-800 hover:text-white border border-slate-700/70">
+                    IA &amp; Ferramentas
+                  </button>
+                  <button type="button" onclick="filterProjects('analytics')" data-filter="analytics" class="facet-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all bg-slate-800/80 text-slate-300 hover:bg-slate-800 hover:text-white border border-slate-700/70">
+                    Estatística &amp; Simulação
+                  </button>
+                  <button type="button" onclick="filterProjects('culture')" data-filter="culture" class="facet-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all bg-slate-800/80 text-slate-300 hover:bg-slate-800 hover:text-white border border-slate-700/70">
+                    Música &amp; Slow Media
+                  </button>
+                </div>
+
+                <a href="https://github.com/MarceloGiazzon" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/10 hover:bg-white/15 text-white border border-white/15 text-xs font-semibold transition-colors w-fit">
+                  <svg width="14" height="14" class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
+                  </svg>
+                  <span>github.com/MarceloGiazzon</span>
+                </a>
+              </div>
+
+              <!-- Grade dos 8 Projetos -->
+              <div id="projects-grid" class="print-grid-2 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+                <!-- Renderizado dinamicamente via JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Rodapé Limpo -->
+  <footer class="border-t border-slate-200 bg-white mt-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex items-center justify-center text-center text-sm text-slate-500">
+      <div>
+        <span class="font-semibold text-slate-800">Marcelo Giazzon</span> • <span data-i18n="footer_role">Especialista GeneXus &amp; Desenvolvimento de Software</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast de Notificação -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none no-print">
+    <div class="bg-slate-900 text-white text-xs font-medium px-4 py-3 rounded-xl shadow-lg flex items-center gap-2.5 border border-slate-700">
+      <svg width="16" height="16" class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+      </svg>
+      <span id="toast-message">Copiado para a área de transferência!</span>
+    </div>
+  </div>
+
+  <!-- MODAL / PÁGINA DEDICADA DE CADA PROJETO (CAMADA INSPIRADORA -> INTERAÇÃO/TELAS -> PROFUNDIDADE TÉCNICA -> README.MD) -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-slate-950/85 backdrop-blur-md p-3 sm:p-6 lg:p-10 no-print" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="max-w-5xl mx-auto bg-[#0b1120] border border-slate-800 rounded-3xl shadow-2xl overflow-hidden text-slate-100 my-auto">
+
+      <!-- Barra Superior de Navegação do Projeto -->
+      <div class="sticky top-0 z-20 bg-[#0b1120]/95 backdrop-blur-md border-b border-slate-800 px-5 sm:px-8 py-4 flex items-center justify-between gap-4">
+        <button type="button" onclick="closeProjectModal()" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition-colors">
+          <svg width="16" height="16" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+          </svg>
+          <span>Todos os Projetos</span>
+        </button>
+
+        <div class="flex items-center gap-2">
+          <button type="button" onclick="copyProjectLink()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-medium transition-colors" title="Copiar link direto deste projeto">
+            <svg width="14" height="14" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+            </svg>
+            <span class="hidden sm:inline">Link Direto</span>
+          </button>
+          <a id="modal-github-url" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-semibold transition-colors">
+            <span>GitHub Repo</span>
+            <svg width="14" height="14" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+            </svg>
+          </a>
+          <button type="button" onclick="closeProjectModal()" class="p-1.5 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-slate-400 hover:text-white transition-colors" aria-label="Fechar">
+            <svg width="18" height="18" class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Conteúdo em Camadas do Projeto -->
+      <div class="p-5 sm:p-8 lg:p-10 space-y-10">
+
+        <!-- CAMADA 1: SUPERFÍCIE NARRATIVA, IDEIA & VISÃO DE MUNDO -->
+        <div class="space-y-6">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <span id="modal-facet-badge" class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-blue-500/15 text-blue-300 border border-blue-500/30">
+              Faceta
+            </span>
+            <span id="modal-status-badge" class="px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">
+              Repositório Público
+            </span>
+          </div>
+
+          <div class="space-y-3">
+            <h2 id="modal-project-title" class="font-display text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+              Nome do Projeto
+            </h2>
+            <p id="modal-project-tagline" class="text-lg sm:text-xl font-medium text-blue-200/90 leading-snug">
+              Tagline do projeto
+            </p>
+          </div>
+
+          <!-- Manifesto / Apresentação da Ideia -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-7 space-y-4 text-slate-300 text-sm sm:text-[15px] leading-relaxed">
+              <p id="modal-idea-p1"></p>
+              <p id="modal-idea-p2"></p>
+            </div>
+            <div class="lg:col-span-5 p-5 rounded-2xl bg-slate-900/90 border border-slate-800 space-y-3">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-400">Visão &amp; Princípio Central</div>
+              <p id="modal-worldview-quote" class="text-sm text-slate-200 italic leading-relaxed"></p>
+              <div id="modal-stack-pills" class="pt-2 flex flex-wrap gap-1.5"></div>
+            </div>
+          </div>
+
+          <!-- Galeria Interativa de Telas / Demonstrações -->
+          <div class="space-y-3 pt-2">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+              <div class="text-xs font-bold uppercase tracking-wider text-slate-400">
+                Experiência, Fluxo &amp; Demonstração
+              </div>
+              <div id="modal-screen-tabs" class="flex flex-wrap gap-1.5"></div>
+            </div>
+
+            <div class="rounded-2xl border border-slate-800 bg-[#060a14] overflow-hidden shadow-inner">
+              <!-- Barra estilo janela de aplicativo -->
+              <div class="px-4 py-2.5 bg-slate-900/90 border-b border-slate-800 flex items-center justify-between gap-3">
+                <div class="flex items-center gap-1.5 shrink-0">
+                  <span class="w-2.5 h-2.5 rounded-full bg-rose-500/70"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-amber-500/70"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-500/70"></span>
+                </div>
+                <span id="modal-screen-caption" class="text-xs font-mono text-slate-400 truncate">Tela 1</span>
+                <span class="text-[11px] text-slate-500 shrink-0">Evidência &amp; Demo</span>
+              </div>
+              <!-- Área visual renderizada -->
+              <div id="modal-screen-canvas" class="p-5 sm:p-8 studio-screen-grid min-h-[260px] flex items-center justify-center"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DIVISOR PARA A NAVEGAÇÃO MAIS TÉCNICA -->
+        <div class="border-t border-slate-800 pt-8 space-y-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-widest text-emerald-400">Abaixo da Superfície</span>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-white mt-0.5">Arquitetura, Limites Honestos &amp; README</h3>
+            </div>
+            <div class="inline-flex p-1 rounded-xl bg-slate-900 border border-slate-800">
+              <button type="button" onclick="switchTechTab('arch')" id="tab-btn-arch" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition-colors">
+                Arquitetura &amp; Limites
+              </button>
+              <button type="button" onclick="switchTechTab('readme')" id="tab-btn-readme" class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition-colors">
+                GitHub README.md
+              </button>
+            </div>
+          </div>
+
+          <!-- Painel 1: Arquitetura, Decisões, Provas & Limites -->
+          <div id="tech-panel-arch" class="space-y-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div class="p-5 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-2">
+                <div class="text-xs font-bold uppercase tracking-wider text-blue-400">Arquitetura &amp; Fluxo</div>
+                <p id="modal-tech-arch" class="text-sm text-slate-300 leading-relaxed"></p>
+              </div>
+              <div class="p-5 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-2">
+                <div class="text-xs font-bold uppercase tracking-wider text-emerald-400">Decisões &amp; Provas</div>
+                <p id="modal-tech-decisions" class="text-sm text-slate-300 leading-relaxed"></p>
+              </div>
+              <div class="p-5 rounded-2xl bg-slate-900/70 border border-slate-800 space-y-2">
+                <div class="text-xs font-bold uppercase tracking-wider text-amber-400">Estado &amp; Limites Honestos</div>
+                <p id="modal-tech-limits" class="text-sm text-slate-300 leading-relaxed"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Painel 2: Arquivo README.md Neutro e Técnico para GitHub -->
+          <div id="tech-panel-readme" class="hidden space-y-3">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-slate-900/90 border border-slate-800 rounded-xl px-4 py-3">
+              <div class="text-xs text-slate-400">
+                Resumo técnico fiel ao <code class="text-slate-200 font-mono">README.md</code> do repositório no GitHub.
+              </div>
+              <button type="button" onclick="copyReadmeMarkdown()" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition-colors shrink-0">
+                <svg width="14" height="14" class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                </svg>
+                <span>Copiar README.md</span>
+              </button>
+            </div>
+            <pre id="modal-readme-code" class="p-5 rounded-2xl bg-[#050811] border border-slate-800 text-xs sm:text-[13px] font-mono text-slate-300 overflow-x-auto leading-relaxed whitespace-pre-wrap"></pre>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts de Dados, Demos Interativas, Idioma e Utilitários -->
+  <script>
+    const FENCE = '\x60\x60\x60';
+
+    // Dados reais do exemplo do Sereno (seed determinística 7 do REFERENCE.md)
+    const SERENO_STEPS = [
+      { k: 0,  hours: 0.0,  words: ['que','vez','refrão','em','você','na','primeira','esse','tocou.','Pensei'], settled: [] },
+      { k: 1,  hours: 5.14, words: ['Pensei','que','vez','refrão','em','você','na','primeira','esse','tocou.'], settled: [0] },
+      { k: 2,  hours: 8.59, words: ['Pensei','que','vez','refrão','em','você','na','primeira','esse','tocou.'], settled: [0,9] },
+      { k: 3,  hours: 11.61,words: ['Pensei','vez','refrão','em','você','na','que','primeira','esse','tocou.'], settled: [0,6,9] },
+      { k: 4,  hours: 14.36,words: ['Pensei','vez','refrão','em','primeira','você','que','na','esse','tocou.'], settled: [0,4,6,9] },
+      { k: 5,  hours: 16.94,words: ['Pensei','vez','refrão','em','primeira','você','que','esse','na','tocou.'], settled: [0,4,6,7,9] },
+      { k: 6,  hours: 19.39,words: ['Pensei','em','vez','refrão','primeira','você','que','esse','na','tocou.'], settled: [0,1,4,6,7,9] },
+      { k: 7,  hours: 21.74,words: ['Pensei','em','vez','você','primeira','na','que','esse','refrão','tocou.'], settled: [0,1,4,6,7,8,9] },
+      { k: 10, hours: 24.0, words: ['Pensei','em','você','na','primeira','vez','que','esse','refrão','tocou.'], settled: [0,1,2,3,4,5,6,7,8,9] }
+    ];
+
+    // Dados reais medidos do Cube4Discovery (tabela 2.3.4 do REFERENCE.md)
+    const C4D_STATS = {
+      efeito: {
+        raw:    [0.637, 0.736, 0.855, 0.673, 0.684, 0.691, 0.610, 0.529, 0.445],
+        deseas: [0.019, 0.249, 0.607, 0.040, 0.105, 0.220, 0.094, -0.007, -0.093],
+        verdict: 'A chuva antecede o faturamento de fertilizantes em 2 semanas.',
+        pFamily: '2,05 × 10⁻¹⁰ (antecede)',
+        rawMinP: '8,55 × 10⁻¹² (F = 33,33 em k = 2)'
+      },
+      placebo: {
+        raw:    [0.643, 0.697, 0.671, 0.628, 0.697, 0.686, 0.605, 0.579, 0.526],
+        deseas: [-0.037, 0.045, -0.093, -0.229, 0.055, 0.129, -0.023, 0.069, 0.091],
+        verdict: 'Nenhum fator antecede o faturamento depois da correção.',
+        pFamily: '1,00 (sem evidência)',
+        rawMinP: '0,101 (F = 2,00 em k = 4)'
+      }
+    };
+
+    let c4dMode = 'efeito';
+    let c4dDeseas = true;
+
+    function updateSerenoDemo(stepIdx) {
+      const idx = Math.max(0, Math.min(SERENO_STEPS.length - 1, Number(stepIdx)));
+      const step = SERENO_STEPS[idx];
+      const wordsEl = document.getElementById('sereno-demo-words');
+      const metaEl = document.getElementById('sereno-demo-meta');
+      const barEl = document.getElementById('sereno-demo-bar');
+      const badgeEl = document.getElementById('sereno-demo-badge');
+      if (!wordsEl || !metaEl || !barEl || !badgeEl) return;
+
+      const settledSet = new Set(step.settled);
+      wordsEl.innerHTML = step.words.map((w, i) => {
+        if (settledSet.has(i)) {
+          return `<span class="text-white font-medium px-1 py-0.5 rounded bg-teal-500/15 border border-teal-400/25">${w}</span>`;
+        }
+        return `<span class="sereno-loose text-slate-400 px-1 py-0.5 rounded bg-slate-800/70 border border-slate-700/70">${w}</span>`;
+      }).join(' ');
+
+      const pct = Math.round((step.hours / 24) * 100);
+      barEl.style.width = `${step.k === 10 ? 100 : Math.min(99.5, pct)}%`;
+      metaEl.textContent = `${step.hours.toFixed(1)}h / 24h • ${step.k} de 10 peças no lugar`;
+      badgeEl.textContent = step.k === 10
+        ? 'LIBERADA • Faixa + bilhete completos'
+        : (step.k === 7 ? 'LIMITE D-021 • 3 peças ficam soltas até a hora' : 'REVELANDO • Nada da música sai do servidor');
+    }
+
+    function updateC4dDemo(mode, deseas) {
+      if (mode !== null) c4dMode = mode;
+      if (deseas !== null) c4dDeseas = deseas;
+
+      const data = C4D_STATS[c4dMode];
+      const arr = c4dDeseas ? data.deseas : data.raw;
+      const barsEl = document.getElementById('c4d-bars');
+      const verdictEl = document.getElementById('c4d-verdict');
+      const statsEl = document.getElementById('c4d-stats');
+      if (!barsEl || !verdictEl || !statsEl) return;
+
+      document.querySelectorAll('[data-c4d-mode]').forEach((b) => {
+        const active = b.getAttribute('data-c4d-mode') === c4dMode;
+        b.className = active
+          ? 'px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-blue-600 text-white'
+          : 'px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white';
+      });
+      document.querySelectorAll('[data-c4d-deseas]').forEach((b) => {
+        const active = (b.getAttribute('data-c4d-deseas') === 'true') === c4dDeseas;
+        b.className = active
+          ? 'px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-emerald-600 text-white'
+          : 'px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300 hover:text-white';
+      });
+
+      barsEl.innerHTML = arr.map((r, k) => {
+        const heightPct = Math.max(6, Math.round(Math.abs(r) * 100));
+        const isPeak = c4dMode === 'efeito' && k === 2;
+        const barColor = r < 0 ? 'bg-slate-600' : (isPeak ? 'bg-sky-400' : (c4dDeseas ? 'bg-slate-500/80' : 'bg-amber-400/80'));
+        return `
+          <div class="flex flex-col items-center gap-1 flex-1">
+            <span class="text-[10px] font-mono ${isPeak ? 'text-sky-300 font-bold' : 'text-slate-400'}">${r.toFixed(2)}</span>
+            <div class="w-full h-24 bg-slate-900/90 border border-slate-800 rounded-md flex items-end p-1">
+              <div class="w-full rounded-sm transition-all duration-300 ${barColor}" style="height:${heightPct}%"></div>
+            </div>
+            <span class="text-[10px] font-mono text-slate-400">k=${k}</span>
+          </div>`;
+      }).join('');
+
+      verdictEl.textContent = data.verdict;
+      statsEl.innerHTML = `<span>p ajustado (família): <strong class="text-white">${data.pFamily}</strong></span><span>p mín. bruto: <strong class="text-slate-200">${data.rawMinP}</strong></span>`;
+    }
+
+    const PROJECTS_DATA = [
+      {
+        slug: 'npdev',
+        name: 'NPDev',
+        facetKey: 'engineering',
+        facetLabel: 'Programação & Plataforma MDA',
+        accent: 'blue',
+        license: 'Pre-1.0 • Apache 2.0',
+        repoUrl: 'https://github.com/MarceloGiazzon/NPDevGeneral',
+        shortDesc: 'Motor orientado a modelos — MDA (Model-Driven Architecture) — que atua como camada determinística entre a intenção e o código gerado, unindo conceitos declarativos inspirados no GeneXus aos fluxos modernos assistidos por IA. Open-source.',
+        tagline: 'Uma especificação JSON inspecionável que valida domínio, regras, fluxos e telas e gera uma aplicação web completa.',
+        ideaP1: 'Aplicações criadas diretamente por prompts funcionam no primeiro dia, mas ficam difíceis de inspecionar, manter ou evoluir. O NPDev propõe um contrato explícito em model.json que concentra conceitos, 14 tipos de campo (incluindo decimal com precisão e escala), invariantes, eventos, fluxos duráveis, telas e permissões.',
+        ideaP2: 'O compilador normaliza o modelo (AST → CompiledModel), planeja a evolução do schema relacional e gera uma FinalApp Java/Spring Boot com API REST/OpenAPI e UI administrativa — entregando o código-fonte ao dono da aplicação sem tranca proprietária.',
+        worldviewQuote: '“O modelo declara o que a aplicação significa; o código gerado é uma projeção determinística; o runtime aplica as regras no servidor — nunca apenas na interface.”',
+        stack: ['Java', 'Spring Boot', 'JSON DSL (3.0)', 'Durable Flows', 'Row-Level Auth', 'NPDevMcp'],
+        arch: 'Pipeline completo: model.json + config.json + $ref/packs → validação JSON Schema (schemaVersion 1.0.0) + semântica → AST → CompiledModel → plano de evolução de banco → emitters Mustache + NPDevRuntimeHost → FinalApp Spring Boot. Modularizado em NPDevContract/dsl, NPDevKernel, NPDevGenerator, NPDevRuntimeHost, NPDevCli e NPDevMcp.',
+        decisions: 'Suporte nativo a decimal (NUMERIC(p,s) / BigDecimal), autorização por registro e campo verificada no servidor, flows duráveis com awaitEvent e compensação onFailure (saga), e regeneração preservando data/, logs/ e secrets/. Evolução de banco distingue InMemory, H2, PostgreSQL (recomendado), MySQL e SQL Server.',
+        limits: 'Classificado como pre-1.0 (branch main evolui rápido). Motores de banco divergem em DDL e locks (“passou em H2” não prova comportamento idêntico em produção). Mudanças destrutivas de schema exigem plano e reconhecimento explícito; a marcação sensitive mascara traces/audit, mas não substitui criptografia.',
+        screens: [
+          {
+            title: '1. Do model.json à FinalApp',
+            caption: 'Pipeline NPDev — Contrato declarativo → CompiledModel → Aplicação Spring Boot',
+            render: () => `
+              <div class="w-full max-w-2xl grid grid-cols-1 sm:grid-cols-2 gap-4 text-left font-mono text-xs">
+                <div class="p-4 rounded-xl bg-slate-900/95 border border-blue-500/30 space-y-2">
+                  <div class="text-blue-400 font-semibold">// model.json (dslVersion 3.0.0)</div>
+                  <div class="text-slate-300 leading-relaxed">{<br>&nbsp;&nbsp;"namespace": "sample.restaurant.saas",<br>&nbsp;&nbsp;"concepts": [{<br>&nbsp;&nbsp;&nbsp;&nbsp;"name": "DiningOrder",<br>&nbsp;&nbsp;&nbsp;&nbsp;"fields": { "status": "enum[Open,Paid]" },<br>&nbsp;&nbsp;&nbsp;&nbsp;"invariants": ["totalCents &gt;= 0"]<br>&nbsp;&nbsp;}],<br>&nbsp;&nbsp;"events": ["DiningOrderPaid"],<br>&nbsp;&nbsp;"flows": ["NotifyVenueWhenOrderPaid"]<br>}</div>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-900/95 border border-emerald-500/30 space-y-2">
+                  <div class="text-emerald-400 font-semibold">// FinalApp Java / Spring Boot</div>
+                  <div class="text-slate-300 space-y-1.5">
+                    <div>✓ REST API + OpenAPI gerados</div>
+                    <div>✓ Listas, Boards Kanban, Calendário &amp; Workbenches</div>
+                    <div>✓ Plano de Schema (Postgres / MySQL / SQL Server)</div>
+                    <div>✓ Durable Flows, Events &amp; Audit Trail</div>
+                    <div>✓ Control Panel Multi-tenant + Row/Field Auth</div>
+                  </div>
+                </div>
+              </div>`
+          },
+          {
+            title: '2. Ecossistema & CLI',
+            caption: './npdev doctor • setup • init • dev — Arquitetura modular + servidor MCP',
+            render: () => `
+              <div class="w-full max-w-2xl space-y-4 text-left font-mono text-xs">
+                <div class="p-3.5 rounded-xl bg-[#050811] border border-slate-800 text-slate-300 space-y-1">
+                  <div><span class="text-blue-400">$</span> ./npdev doctor</div>
+                  <div class="text-slate-400">postgres: supports everything NPDev asks for | sqlserver: supports everything</div>
+                  <div class="pt-1"><span class="text-blue-400">$</span> ./npdev dev --model NPDevSamples/restaurant-saas-multitenant/Input/model.json</div>
+                  <div class="text-emerald-400">validate: ok → generate: ok → build: ok → ready http://localhost:18080</div>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
+                  <div class="p-3 rounded-xl bg-slate-900 border border-slate-800"><div class="text-blue-300 font-semibold">NPDevContract/dsl</div><div class="text-[11px] text-slate-400 mt-0.5">Schema, AST &amp; Compiler</div></div>
+                  <div class="p-3 rounded-xl bg-slate-900 border border-slate-800"><div class="text-emerald-300 font-semibold">NPDevKernel</div><div class="text-[11px] text-slate-400 mt-0.5">Flows, Auth, Adapters</div></div>
+                  <div class="p-3 rounded-xl bg-slate-900 border border-slate-800"><div class="text-purple-300 font-semibold">NPDevGenerator</div><div class="text-[11px] text-slate-400 mt-0.5">Emitters, UI &amp; Migrations</div></div>
+                  <div class="p-3 rounded-xl bg-slate-900 border border-slate-800"><div class="text-sky-300 font-semibold">NPDevRuntimeHost</div><div class="text-[11px] text-slate-400 mt-0.5">Template da FinalApp</div></div>
+                  <div class="p-3 rounded-xl bg-slate-900 border border-slate-800"><div class="text-amber-300 font-semibold">NPDevCli</div><div class="text-[11px] text-slate-400 mt-0.5">Setup, Dev &amp; Deploy</div></div>
+                  <div class="p-3 rounded-xl bg-slate-900 border border-slate-800"><div class="text-teal-300 font-semibold">NPDevMcp</div><div class="text-[11px] text-slate-400 mt-0.5">Autoria assistida por IA</div></div>
+                </div>
+              </div>`
+          }
+        ],
+        readme: `# NPDev (NPDevGeneral)\n\nPlataforma open-source de desenvolvimento orientada a modelos (MDA): uma especificação \`model.json\` inspecionável descreve conceitos, regras, capacidades, eventos, fluxos duráveis, telas e permissões; a plataforma valida o modelo e gera uma aplicação Java/Spring Boot executável.\n\n## Pipeline\n\`model.json\` + \`config.json\` + packs → JSON Schema & validações semânticas → AST → \`CompiledModel\` → plano de evolução de schema → \`NPDevGenerator\` + \`NPDevRuntimeHost\` → **FinalApp Java/Spring Boot**.\n\n## Módulos Principais\n- \`NPDevContract/dsl\`: JSON Schema, parser, AST, compilador e mapeamento SQL (incluindo \`decimal\` / \`NUMERIC(p,s)\`).\n- \`NPDevKernel\`: Semântica de execução, flows duráveis, eventos, auditoria, auth/row-level auth e adapters.\n- \`NPDevGenerator\` & \`NPDevRuntimeHost\`: Emitters, UI administrativa, planos de migração e montagem da FinalApp.\n- \`NPDevCli\` & \`NPDevMcp\`: CLI portátil \`./npdev\` e servidor MCP para autoria assistida por IA.\n\n## Quickstart\n${FENCE}sh\n./npdev doctor\n./npdev setup\n./npdev init ../minha-aplicacao\n./npdev dev --model ../minha-aplicacao/model.json\n${FENCE}`
+      },
+      {
+        slug: 'ptrack',
+        aliases: ['ptrace'],
+        name: 'ProcessTrackerForAI (ptrack)',
+        facetKey: 'ai',
+        facetLabel: 'IA & Supervisão de Processos',
+        accent: 'emerald',
+        license: 'Rust • v0.7.0 (< 3 MB) • MIT',
+        repoUrl: 'https://github.com/MarceloGiazzon/ProcessTrackerForAI',
+        shortDesc: 'Supervisor local em binário único Rust (< 3 MB, sem banco e sem daemon) para processos longos iniciados por agentes de IA — com estados honestos (running, quiet, stalled?, lost), dashboard local, MCP e hook para Claude Code.',
+        tagline: 'Seu agente de IA iniciou algo há uma hora. Ainda está vivo? Nenhum processo longo deve rodar no escuro.',
+        ideaP1: 'Agentes de codificação (Claude Code, Codex, Cursor, Gemini CLI) disparam builds, testes e servidores que rodam por minutos ou horas. Depois ninguém sabe o que segue ativo, se travou em silêncio ou como terminou — e pedir “status” ao agente faz ele queimar tokens lendo logs.',
+        ideaP2: 'O ptrack supervisiona a árvore inteira de processos (Win32 Job Object no Windows; process group + processo guard dead-man’s-switch no Unix), grava heartbeats e CPU da árvore em log legível e entrega observabilidade com zero tokens para humanos (CLI + dashboard em 127.0.0.1) e chamadas curtas via MCP para agentes.',
+        worldviewQuote: '“Um job cujo supervisor desapareceu é mostrado como lost, nunca como ainda rodando e nunca como aprovado. O ponto de interrogação em stalled? admite o que o supervisor não consegue ver.”',
+        stack: ['Rust 2024', 'Win32 Job Objects', 'Unix Process Groups', 'MCP (stdio)', 'HTTP std Dashboard', 'Claude Code Hook'],
+        arch: 'Minimalismo radical: zero banco, zero daemon e apenas 4 crates permitidos (serde, serde_json, libc, windows-sys). Um JSON por job (jobs/<id>.json) com escritor único (o supervisor atualiza heartbeat a cada 2s; demais comandos só leem ou criam marcadores .stop/.paused), parser CLI, servidor HTTP embutido (src/ui.html) e servidor JSON-RPC MCP escritos à mão sobre a stdlib.',
+        decisions: 'Binário de release abaixo de 3 MB garantido pelo CI (6 targets: Windows, Linux musl e macOS) e 66 testes (35 E2E rodando o binário real + 31 unitários). Hook PreToolUse para Claude Code cobre Bash e PowerShell (via base64 em variável de ambiente, evitando CLIXML no PowerShell 5.1) e ptrack require protege scripts fora de supervisão. Motivado por evidência real no NPDev (96 de 771 logs tinham 0 bytes).',
+        limits: 'v0.7.0 early (MIT). Pausar processos pode desestabilizar JVMs (Gradle/Maven) e conexões de rede; processos que chamam setsid ou escapam do Job Object fogem do controle; CPU da árvore não enxerga daemons externos (por isso stalled?); jobs não recebem stdin e comandos/logs ficam gravados sem redação de segredos. v1.0 prevê formato estável, binários assinados e winget/Scoop/Homebrew.',
+        screens: [
+          {
+            title: '1. Estados Honestos & Heartbeats',
+            caption: 'ptrack list & logs/<id>.log — Classificação por output + CPU da árvore (zero tokens)',
+            render: () => `
+              <div class="w-full max-w-2xl space-y-3 text-left font-mono text-[11px]">
+                <div class="p-3.5 rounded-xl bg-[#050811] border border-emerald-500/30 space-y-1.5 overflow-x-auto">
+                  <div class="text-emerald-400">$ ptrack list</div>
+                  <div class="text-slate-500 border-b border-slate-800 pb-1">ID      STATE     ACTIVITY   DUR    AGENT   PROJECT  LABEL</div>
+                  <div class="text-slate-200"><span class="text-emerald-400">k3f9a2</span>  running   <span class="text-sky-300">quiet</span>      04:12  claude  NPDev    gradle build</div>
+                  <div class="text-slate-200"><span class="text-amber-400">m8d1c0</span>  running   <span class="text-amber-300">stalled?</span>   11:40  codex   NPDev    e2e gate</div>
+                  <div class="text-slate-300"><span class="text-emerald-300">a7b2e4</span>  passed    —          01:08  claude  ptrack   cargo test</div>
+                  <div class="text-slate-400"><span class="text-rose-400">9f01be</span>  lost      —          00:52  cursor  demo     orphan server</div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-slate-300 space-y-1">
+                  <div class="text-slate-500"># logs/k3f9a2.log — heartbeats automáticos em silêncio</div>
+                  <div># [ptrack] 00:01:30 running, no output for 30s, tree cpu=41s</div>
+                  <div># [ptrack] 00:02:00 <span class="text-sky-300">quiet</span>, no output for 1m00s, tree cpu=1m12s</div>
+                  <div class="text-emerald-400"># ended: 2026-11-28T02:14:09Z exit=0 duration=04:04 output=none state=passed</div>
+                </div>
+              </div>`
+          },
+          {
+            title: '2. Sem Banco, Sem Daemon (< 3 MB)',
+            caption: 'Windows Job Object (CREATE_SUSPENDED) • Unix __guard • Loopback Dashboard + MCP',
+            render: () => `
+              <div class="w-full max-w-2xl grid grid-cols-1 sm:grid-cols-3 gap-3 text-left text-xs">
+                <div class="p-4 rounded-xl bg-slate-900 border border-emerald-500/30 space-y-1.5">
+                  <div class="text-emerald-300 font-bold font-mono">Escritor Único</div>
+                  <p class="text-[11px] text-slate-300 leading-relaxed">Apenas o supervisor escreve jobs/&lt;id&gt;.json a cada 2s. Outros comandos só leem ou gravam marcadores .stop/.paused.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-900 border border-blue-500/30 space-y-1.5">
+                  <div class="text-blue-300 font-bold font-mono">Árvore Inteira</div>
+                  <p class="text-[11px] text-slate-300 leading-relaxed">Win32 Job Object (KILL_ON_JOB_CLOSE) no Windows e process group + ptrack __guard (pipe dead-man's-switch) no Unix.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-900 border border-amber-500/30 space-y-1.5">
+                  <div class="text-amber-300 font-bold font-mono">Dashboard &amp; MCP</div>
+                  <p class="text-[11px] text-slate-300 leading-relaxed">Dashboard 127.0.0.1 com token no fragmento da URL; MCP stdio read-only por padrão (--allow-control opcional).</p>
+                </div>
+              </div>`
+          }
+        ],
+        readme: `# ProcessTrackerForAI (ptrack)\n\nSupervisor local de processos em binário único Rust (< 3 MB, sem banco e sem daemon) para registrar, monitorar e controlar tarefas longas iniciadas por agentes de IA e ferramentas de desenvolvimento.\n\n## Estados Honestos\n- **Estado:** \`running\`, \`paused\`, \`passed\`, \`failed\`, \`cancelled\` e \`lost\` (nunca relata um supervisor morto como rodando ou aprovado).\n- **Atividade em silêncio:** \`running\` (output < 60s), \`quiet\` (silencioso, mas árvore usa CPU ≥ 1%) e \`stalled?\` (sem output nem CPU há 300s — apenas aviso).\n\n## Recursos\n- **Árvore inteira:** Job Object no Windows (\`CREATE_SUSPENDED\`); process group + \`ptrack __guard\` no Unix.\n- **Observabilidade zero-token:** \`ptrack list\`, dashboard HTTP embutido (\`ptrack ui\` em \`127.0.0.1\`) e servidor MCP stdio (\`ptrack mcp\`).\n- **Camadas de garantia:** hook \`PreToolUse\` no Claude Code (Bash + PowerShell), \`ptrack require\` em scripts e \`ptrack instructions\`.\n\n## Uso Rápido\n${FENCE}sh\nptrack run -d -l "full build" -- gradle build\nptrack list\nptrack status k3f9a2\nptrack tail k3f9a2 -f\nptrack ui\n${FENCE}`
+      },
+      {
+        slug: 'mockuper',
+        name: 'Mockuper',
+        facetKey: 'engineering',
+        facetLabel: 'Dados Sintéticos • SQL/OpenAPI + IA',
+        accent: 'purple',
+        license: 'Python 3.12 • 384 Testes • MIT',
+        repoUrl: 'https://github.com/MarceloGiazzon/Mockuper',
+        shortDesc: 'Gerador CLI determinístico de dados fictícios (SQL SQLite/MySQL ou chamadas HTTP via OpenAPI) a partir de um schema e uma demanda textual — código garante PK/FK/UNIQUE/CHECK e IA gera apenas conteúdo semântico com cache offline.',
+        tagline: 'Código determinístico garante chaves e integridade relacional; IA entra só onde traz riqueza semântica.',
+        ideaP1: 'Massas de teste manuais violam FKs, restrições UNIQUE/CHECK ou geram textos sem conexão com o domínio — e dados reais de produção nunca deveriam entrar em ambientes de teste. O Mockuper lê um DDL (SQLite ou MySQL) ou especificação OpenAPI 3.0/3.1 junto com uma demanda em linguagem natural e resolve a ordem topológica completa.',
+        ideaP2: 'A arquitetura separa estrutura e semântica: a IA nunca escolhe PKs ou FKs. O pipeline E1/E2/E3 delega chaves, datas, cardinalidades e coerência entre FKs irmãs/N:N ao código semeado, enquanto lotes llm_pool e llm_rows geram razões sociais e notas coerentes (ex.: churn notes para clientes churned), validados por verificador interno e oráculo SQLite.',
+        worldviewQuote: '“A IA nunca decide uma chave primária ou estrangeira. Código determinístico fecha o grafo relacional e o oráculo SQLite prova 0 violações; respostas semânticas ficam em cache para reprodução offline.”',
+        stack: ['Python 3.12', 'Typer & Pydantic v2', 'SQLAlchemy & sqlglot', 'Faker & NumPy', 'OpenAPI 3.0/3.1', 'Hypothesis'],
+        arch: 'CLI Typer (schema show, plan, run, rollback) sobre src/mockuper/: leitura DDL SQLite (reflexão em memória), MySQL (sqlglot) e OpenAPI → grafo topológico com autorreferências e ciclos com FK anulável → coerência entre FKs irmãs, cadeias e associativas N:N → classificação E1 (heurística) + E2 (IA) → execução E3 com cache por hash (--cache-only) → verificador interno + oráculo SQLite → saída SQL atômica ou API runner (dry-run JSONL por padrão, --apply e rollback reverso).',
+        decisions: 'Suíte com 384 testes passando (uv run pytest -q; 10.512 linhas Python). Proíbe random, uuid4 e relógio nos dados (RNG central semeado). Na execução real de examples/crm_saas.yaml (--rows 0.1 --cache-only), gerou 25 empresas e 178 contatos com oráculo SQLite: 0 violações e 100% das 13 chamadas servidas do cache.',
+        limits: 'Implementação v4 funcional em CLI (v0.0.1 no pyproject.toml; licença MIT declarada, mas arquivo LICENSE ainda não criado e release 0.1.0 pendente). Não executa modelos locais (usa provedores gratuitos compatíveis com OpenAI), não lê nem anonimiza dados de produção, não interpreta CHECKs complexos arbitrários e exige homologação para --apply.',
+        screens: [
+          {
+            title: '1. Plano & Oráculo SQLite (Saída Real)',
+            caption: 'Saída real de examples/crm_saas.yaml (--rows 0.1 --cache-only) — 0 violações no oráculo',
+            render: () => `
+              <div class="w-full max-w-2xl space-y-3 text-left font-mono text-[11px]">
+                <div class="p-3.5 rounded-xl bg-[#050811] border border-purple-500/30 space-y-1 overflow-x-auto">
+                  <div class="text-purple-300">$ uv run mockuper plan -c examples/crm_saas.yaml --rows 0.1</div>
+                  <div class="text-slate-400">Plano — tier medio, seed 42, locale pt_BR • ~13 chamadas LLM</div>
+                  <div class="text-slate-300 pt-1">organizations (~25): id <span class="text-sky-300">[key]</span> • industry/status <span class="text-emerald-300">[local]</span> • legal_name <span class="text-purple-300">[llm_pool]</span></div>
+                  <div class="text-slate-300">contacts (~163): id <span class="text-sky-300">[key]</span> • organization_id <span class="text-sky-300">[fk]</span> • full_name <span class="text-emerald-300">[local]</span> • notes <span class="text-purple-300">[llm_rows]</span></div>
+                </div>
+                <div class="p-3.5 rounded-xl bg-slate-900/90 border border-emerald-500/30 space-y-1 text-slate-200">
+                  <div class="text-purple-300">$ uv run mockuper run -c examples/crm_saas.yaml --rows 0.1 --cache-only --out seed.sql</div>
+                  <div>linhas: <strong class="text-white">organizations=25, contacts=178</strong></div>
+                  <div class="text-emerald-400 font-semibold">oráculo SQLite: 0 violações</div>
+                  <div class="text-slate-400">IA: 13 chamadas, 24.798 tokens, 13 do cache, 0 failovers, válidas na 1ª: 100%</div>
+                </div>
+              </div>`
+          },
+          {
+            title: '2. SQL Gerado com Coerência Semântica',
+            caption: 'Trecho real de 04-seed-excerpt.sql — Notas de vendas coerentes com status (active vs churned)',
+            render: () => `
+              <div class="w-full max-w-2xl p-4 rounded-xl bg-[#050811] border border-slate-800 text-left font-mono text-[11px] text-slate-300 space-y-2 overflow-x-auto">
+                <div class="text-slate-500">-- organizations (fictício • seed 42 • locale pt_BR)</div>
+                <div>('158c5b06...', 'saas', <span class="text-emerald-400">'active'</span>,  'TechNova Soluções Ltda')</div>
+                <div>('071e25d1...', 'saas', <span class="text-amber-400">'churned'</span>, 'InovaCloud Sistemas Ltda')</div>
+                <div class="text-slate-500 pt-1.5">-- contacts (notas geradas em llm_rows respeitando setor + status do pai)</div>
+                <div><span class="text-emerald-400">[active]</span>  Isabel Novais → "Cliente demonstra interesse em upgrade de plano anual para SaaS de gestão."</div>
+                <div><span class="text-amber-400">[churned]</span> Julia Souza   → "Cliente cancelou contrato após falha na migração de dados."</div>
+                <div><span class="text-amber-400">[churned]</span> Aurora Costa  → "Expressou insatisfação com suporte técnico; risco de churn elevado."</div>
+              </div>`
+          }
+        ],
+        readme: `# Mockuper\n\nGera dados fictícios de qualidade para desenvolvimento e testes a partir de um **schema** SQL (SQLite/MySQL) ou OpenAPI e de uma **demanda em linguagem natural**. Escreve \`INSERT\`s SQL ou prepara chamadas HTTP para a API alvo, preservando chaves, relações e restrições.\n\n## Separação Estrutura × Semântica\n- **Código determinístico (\`key\`, \`fk\`, \`local\`):** resolve PKs, UUIDs semeados, ordem topológica, autorreferências, ciclos com FK anulável, coerência entre FKs irmãs/N:N e datas.\n- **IA (\`llm_pool\`, \`llm_rows\`):** gera apenas conteúdo semântico (razão social, descrições, notas contextuais), com cache offline reprodutível (\`--cache-only\`).\n- **Validação:** verificador interno + oráculo SQLite (0 violações) antes de gravar o SQL final; API usa \`dry-run\` em JSONL por padrão e suporta \`--apply\` + \`rollback\`.\n\n## Stack\nPython 3.12+ • Typer • Pydantic v2 • SQLAlchemy • sqlglot • Faker • NumPy • pytest & Hypothesis (384 testes)\n\n## Uso Rápido\n${FENCE}bash\nuv run mockuper schema show --ddl examples/crm_saas.sql\nuv run mockuper plan -c examples/crm_saas.yaml --rows 0.1\nuv run mockuper run -c examples/crm_saas.yaml --rows 0.1 --out seed.sql\n${FENCE}`
+      },
+      {
+        slug: 'sereno',
+        name: 'Sonoro Sereno',
+        facetKey: 'culture',
+        facetLabel: 'Música, Slow Media & Anti-Spoiler',
+        accent: 'teal',
+        license: 'TypeScript • Next.js 16 • MIT',
+        repoUrl: 'https://github.com/MarceloGiazzon/Sereno',
+        shortDesc: 'Uma playlist onde quem ouve recebe uma música por dia e o bilhete da próxima se organiza sozinho nas 24 h anteriores — sem cadastro, sem chaves de terceiros, só links e sem spoiler por construção.',
+        tagline: 'Uma música por dia, com um bilhete que se monta sozinho. A espera faz parte do presente.',
+        ideaP1: 'O Sereno é um jeito de presentear com uma playlist devagar: quem cria cola links do YouTube ou Spotify e escreve um bilhete para cada faixa; quem ouve abre um único link, sem conta e sem instalar nada. Durante as 24 horas antes da próxima faixa, o bilhete aparece embaralhado e vai se arrumando devagar.',
+        ideaP2: 'Por trás da delicadeza há engenharia rigorosa: o tempo é decidido no servidor, uma única função (toListenerView) controla todas as saídas públicas e o sorteio criptográfico garante que ao menos 3 palavras fiquem soltas até a liberação — nada da música vaza nem no DevTools.',
+        worldviewQuote: '“A graça não está em tocar música — isso já existe em todo lugar — e sim na escassez e no ritual: uma faixa por dia, o bilhete se organizando devagar e a expectativa pela próxima.”',
+        stack: ['Next.js 16', 'React 19', 'TypeScript', 'PostgreSQL 17', 'Drizzle ORM', 'Web Push'],
+        arch: 'App único Next.js (App Router) com src/core puro (calendário Luxon, motor de revelação, links, .ics RFC 5545, feed Atom — pureza imposta pelo ESLint), PostgreSQL 17 com 14 tabelas, CSS próprio sem Tailwind (14 temas com teste AA), push na hora exata via Vercel Queues ou scheduler em VPS Docker + Caddy, e i18n em PT/ES/EN.',
+        decisions: 'História D-021: uma revisão automatizada provou que deixar 2 peças soltas permitia deduzir 100% dos bilhetes; o motor foi refeito para manter ≥3 soltas (sempre ≥2 bilhetes possíveis) e travar o bilhete no início da revelação. Verificado por ~1.740 testes unitários/fast-check, ~1.010 de integração Postgres, ~100 E2E (10 portas com relógio controlado) e Lighthouse 0,99 perf / 1,00 acessibilidade.',
+        limits: 'Funcional até o marco M9 (contas opcionais com scrypt/OAuth PKCE e convites de uso único imunes a prévia do WhatsApp). Pendentes de validação em aparelhos físicos: spike de abertura de deep links (Android/iOS), configuração final de SMTP/OAuth e gravação do GIF de demonstração. Push no iOS exige instalar na tela de início (.ics é o lembrete principal).',
+        screens: [
+          {
+            title: '1. Demo do Bilhete (Algoritmo Real)',
+            caption: 'Arraste o relógio (0h → 24h) • Curva p^1.35 + regra D-021 (3 peças soltas até a hora)',
+            onRender: () => updateSerenoDemo(3),
+            render: () => `
+              <div class="w-full max-w-2xl space-y-5 text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span class="inline-flex items-center gap-2 text-teal-300 font-semibold">
+                    <span class="w-2.5 h-2.5 rounded-full bg-teal-400 ring-4 ring-teal-400/20"></span>
+                    <span class="sereno-serif text-base text-white lowercase tracking-wide">sereno</span>
+                  </span>
+                  <span id="sereno-demo-badge" class="px-2.5 py-1 rounded-full bg-teal-500/15 border border-teal-500/30 text-[11px] text-teal-200 font-mono">REVELANDO</span>
+                </div>
+                <div class="p-5 sm:p-6 rounded-2xl bg-slate-900/90 border border-dashed border-slate-700 space-y-4">
+                  <div class="text-[11px] font-mono uppercase tracking-wider text-slate-400">Amanhã · Faixa 2 (exemplo com semente 7 de src/core/reveal)</div>
+                  <div id="sereno-demo-words" class="sereno-serif text-lg sm:text-xl leading-relaxed flex flex-wrap gap-1.5"></div>
+                  <div class="space-y-1.5 pt-2">
+                    <div class="h-1.5 w-full rounded-full bg-slate-800 overflow-hidden">
+                      <div id="sereno-demo-bar" class="h-full bg-teal-400 transition-all duration-300" style="width:48%"></div>
+                    </div>
+                    <div class="flex items-center justify-between text-[11px] font-mono text-slate-400">
+                      <span id="sereno-demo-meta">11.6h / 24h • 3 de 10 peças no lugar</span>
+                      <span>Nada da música no payload</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex items-center gap-3 text-xs">
+                  <span class="font-mono text-slate-400 shrink-0">0h</span>
+                  <input type="range" min="0" max="8" value="3" oninput="updateSerenoDemo(this.value)" class="w-full accent-teal-400 cursor-pointer" aria-label="Avançar janela de revelação" />
+                  <span class="font-mono text-teal-300 shrink-0">24h</span>
+                </div>
+              </div>`
+          },
+          {
+            title: '2. Captura Real (/sobre)',
+            caption: 'docs/media/sobre-pt-BR.png — Interface real do Sereno em produção',
+            render: () => `
+              <div class="w-full max-w-2xl space-y-3 text-center">
+                <img src="https://raw.githubusercontent.com/MarceloGiazzon/Sereno/main/docs/media/sobre-pt-BR.png" alt="Captura real da página /sobre do Sereno em português" class="w-full rounded-xl border border-slate-700/80 shadow-xl" onerror="this.outerHTML='<div class=\\'p-6 rounded-xl bg-slate-900 border border-slate-800 text-xs text-slate-400\\'>Imagem externa indisponível offline (docs/media/sobre-pt-BR.png no GitHub).</div>'" />
+                <div class="text-[11px] text-slate-400 font-mono">Captura real do repositório: três momentos do bilhete, sem cadastro e em 3 idiomas</div>
+              </div>`
+          }
+        ],
+        readme: `# Sereno\n\nUma playlist em que quem ouve recebe **uma música por dia**. Quem cria cola links do YouTube ou Spotify e escreve um bilhete para cada faixa; quem ouve abre um único link, sem conta e sem nada para instalar. Nas 24 horas antes da liberação, o bilhete da próxima faixa aparece embaralhado e **se organiza sozinho**, sem que nada da música chegue ao navegador antes da hora.\n\n## Propriedades\n- **Zero cadastro e zero chaves obrigatórias:** só \`DATABASE_URL\`; metadados via oEmbed público e VAPID gerados pela instância.\n- **Sem spoiler por construção:** porta única \`toListenerView()\` + ao menos 3 peças soltas até a liberação (sempre ≥2 textos possíveis).\n- **Só links:** sem áudio hospedado nem player embutido; abre no app do YouTube ou Spotify do ouvinte.\n- **Completo:** calendário fixo ou no ritmo de cada um, \`.ics\`, push na hora exata, letras/tradução/cifras, encarte imprimível, epílogo, 14 temas e i18n (pt-BR, es, en).\n\n## Stack\nNext.js 16 (App Router) • React 19 • TypeScript • PostgreSQL 17 • Drizzle ORM • Zod • Luxon • Web Push • MIT License\n\n## Desenvolvimento\n${FENCE}bash\npnpm install\ncp .env.example .env\npnpm db:up && pnpm db:migrate\npnpm dev\n${FENCE}`
+      },
+      {
+        slug: 'cube4discovery',
+        name: 'Cube4Discovery',
+        facetKey: 'analytics',
+        facetLabel: 'Estatística Causal & OLAP',
+        accent: 'indigo',
+        license: 'Python • Protótipo de Pesquisa',
+        repoUrl: 'https://github.com/MarceloGiazzon/Cube4Discovery',
+        shortDesc: 'Conector OLAP (DuckDB/Polars) e motor de precedência temporal (Granger) que cruza séries de ERPs com clima, câmbio e comércio exterior, removendo sazonalidade e calibrado contra falsos positivos.',
+        tagline: 'O que veio antes da mudança? Ache o que existe. Não invente o que não existe.',
+        ideaP1: 'Sistemas transacionais respondem bem ao “o que aconteceu” e mal ao “por quê”. O Cube4Discovery cruza séries de uma base privada (como vendas semanais de um ERP) com séries públicas reais (chuva INMET/NASA POWER, PTAX e IC-Br do Banco Central, Comex Stat e El Niño NOAA) para testar o que precedeu a mudança.',
+        ideaP2: 'Duas séries sazonais independentes enganam facilmente uma planilha (correlação de 0,64 e ~85% de falsos positivos no Granger bruto). O motor remove sazonalidade via regressão harmônica, verifica estacionariedade (ADF) e aplica dupla correção de Bonferroni (defasagens × fatores), tratando “sem evidência” com a mesma dignidade de um achado.',
+        worldviewQuote: '“O pior erro de um motor causal não é deixar de achar — é inventar relações. Um ‘não’ confiável evita uma decisão errada e vale tanto quanto o ‘sim’.”',
+        stack: ['Python 3.11', 'FastAPI', 'DuckDB & Polars', 'statsmodels', 'Celery & Redis', 'Playwright'],
+        arch: 'FastAPI (validação por campo em Pydantic v2) → fila Celery/Redis (jobs com TTL de 7 dias e progresso por etapa) → cubo OLAP em memória (DuckDB + Polars/Arrow) → conectores públicos reais com cache atômico (INMET BDMEP, NASA POWER, BCB SGS, Comex Stat, NOAA ONI, IBGE) → motor estatístico (harmônicos → ADF → Granger F-test → Bonferroni).',
+        decisions: 'Calibrado em 200 simulações Monte Carlo por cenário (32 testes de calibração + 111 unitários + 46 E2E = 189 testes): falso positivo cai de 85,5% para 3,5%. Proveniência explícita (real vs simulado), ONI datado só quando fica conhecido (sem look-ahead) e sem scraping de dados CC BY-NC (CEPEA rotulado como simulado).',
+        limits: 'Protótipo de pesquisa. Ainda não construídos: endpoint de ingestão do agente on-premises HTTPS, conectores nativos Protheus/Siagri/SQL Server (hoje lê SQLite no layout Protheus), chamada real de LLM para mapping.yaml, regra de mínimo por célula (k-anonymity, pré-requisito para LGPD), autenticação e cointegração.',
+        screens: [
+          {
+            title: '1. Efeito vs Placebo (Dados Reais)',
+            caption: 'Correlação de Pearson (k=0..8 semanas) • Dados reais INMET Sorriso/Nova Mutum (106 semanas)',
+            onRender: () => updateC4dDemo('efeito', true),
+            render: () => `
+              <div class="w-full max-w-2xl space-y-4 text-left">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <div class="flex items-center gap-1.5">
+                    <button type="button" data-c4d-mode="efeito" onclick="updateC4dDemo('efeito', null)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-blue-600 text-white">Cenário: Efeito (lag 2)</button>
+                    <button type="button" data-c4d-mode="placebo" onclick="updateC4dDemo('placebo', null)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300">Cenário: Placebo</button>
+                  </div>
+                  <div class="flex items-center gap-1.5">
+                    <button type="button" data-c4d-deseas="false" onclick="updateC4dDemo(null, false)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-800 text-slate-300">Séries Brutas</button>
+                    <button type="button" data-c4d-deseas="true" onclick="updateC4dDemo(null, true)" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-emerald-600 text-white">Sem Sazonalidade</button>
+                  </div>
+                </div>
+                <div id="c4d-bars" class="flex items-end gap-1.5 pt-1"></div>
+                <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 space-y-1">
+                  <div id="c4d-verdict" class="text-xs font-semibold text-white"></div>
+                  <div id="c4d-stats" class="flex flex-wrap gap-x-4 gap-y-1 text-[11px] font-mono text-slate-400"></div>
+                  <div class="text-[10px] text-slate-500">Granger mostra precedência, não prova causa. Chuva INMET (real) × ERP demo (simulado, semente 20261103).</div>
+                </div>
+              </div>`
+          },
+          {
+            title: '2. Calibração & Fronteira de Privacidade',
+            caption: 'Monte Carlo (200 simulações) + transparência total sobre o que sai da empresa',
+            render: () => `
+              <div class="w-full max-w-2xl grid grid-cols-1 sm:grid-cols-2 gap-4 text-left text-xs">
+                <div class="p-4 rounded-xl bg-slate-900 border border-sky-500/30 space-y-2.5">
+                  <div class="text-sky-300 font-bold uppercase tracking-wider text-[11px]">Calibração (200 simulações)</div>
+                  <div class="space-y-1.5 font-mono text-[11px]">
+                    <div class="flex justify-between"><span class="text-slate-400">Sazonalidade SEM remoção:</span><span class="text-amber-400 font-bold">85,5% FP</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Sazonalidade COM remoção:</span><span class="text-emerald-400 font-bold">3,5% FP</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Detecção efeito real (0,6):</span><span class="text-sky-300 font-bold">99,5%</span></div>
+                    <div class="flex justify-between"><span class="text-slate-400">Suíte de testes total:</span><span class="text-white font-bold">189 testes</span></div>
+                  </div>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-900 border border-amber-500/30 space-y-2">
+                  <div class="text-amber-300 font-bold uppercase tracking-wider text-[11px]">Privacidade (Desenho vs Hoje)</div>
+                  <div class="text-[11px] text-slate-300 space-y-1 leading-relaxed">
+                    <div><strong class="text-sky-300">Sai:</strong> totais por município × semana × produto.</div>
+                    <div><strong class="text-emerald-300">Nunca sai:</strong> nome, CPF/CNPJ, número de nota (testado).</div>
+                    <div><strong class="text-amber-300">Falta p/ piloto:</strong> regra de mínimo por célula e endpoint HTTPS do agente.</div>
+                  </div>
+                </div>
+              </div>`
+          }
+        ],
+        readme: `# Cube4Discovery\n\nConector multidimensional (OLAP) e motor de precedência temporal. Cruza séries de uma base privada (ERP, CRM, pesquisa) com séries públicas (INMET BDMEP, NASA POWER, BCB PTAX/IC-Br, Comex Stat, NOAA ONI) e testa o que **veio antes** de uma mudança, após remover sazonalidade e corrigir múltiplas comparações.\n\n## Pipeline Estatístico\n1. **Agregação na origem** (totais por município × semana × produto; sem dados pessoais).\n2. **Cubo DuckDB + Polars** em memória unindo fato interno e dimensões externas.\n3. **Regressão harmônica** (2 harmônicos semanal / 3 mensal) para remover sazonalidade.\n4. **ADF** (estacionariedade) + **Teste F de Granger** + **dupla correção de Bonferroni** (defasagens × fatores).\n5. **Calibração Monte Carlo:** 200 simulações por cenário (falsos positivos caem de ~85,5% para 3,5%).\n\n## Stack\nPython 3.11+ • FastAPI • Celery 5 • Redis 7 • DuckDB • Polars • statsmodels • Playwright\n\n## Quickstart\n${FENCE}bash\ngit clone https://github.com/MarceloGiazzon/Cube4Discovery.git\ncd Cube4Discovery && cp .env.example .env\ndocker compose up --build\ndocker compose exec api python scripts/prepare_demo.py\n${FENCE}`
+      },
+      {
+        slug: 'wmsofficethegame',
+        name: 'WmsOffice: The Game',
+        facetKey: 'analytics',
+        facetLabel: 'Logística, Simulação & Ponte ERP',
+        accent: 'orange',
+        license: 'TypeScript + NPDev + Python',
+        repoUrl: 'https://github.com/MarceloGiazzon/WmsOfficeTheGame',
+        shortDesc: 'Simulador estratégico de armazém em Canvas 2D com 5 políticas operacionais, backend próprio em NPDev e ponte Python bidirecional que exporta partidas para o WmsOffice corporativo.',
+        tagline: 'Regras reais de WMS transformadas em simulação determinística — integrada por ponte ao WmsOffice corporativo.',
+        ideaP1: 'Nascido da reconstrução de conceitos do WmsOffice original (criado em GeneXus entre 2011–2013), o jogo transforma decisões reais de armazenagem — onde alocar cada palete, como evitar congestionamento de corredores e como cumprir SLAs — em um turno jogável das 08:00 às 18:00 em Canvas 2D.',
+        ideaP2: 'Mais do que um simulador isolado, o projeto conecta dois mundos: uma política (WmsReal) consulta a regra Java de alocação no backend NPDev, enquanto uma ponte Python traduz o rastro de uma partida em documentos reais no WmsOffice corporativo — e importa armazéns corporativos como cenários jogáveis.',
+        worldviewQuote: '“Quando você domina as regras reais de um armazém, consegue simulá-las com precisão em um jogo e ainda espelhar o turno inteiro de volta no sistema corporativo.”',
+        stack: ['TypeScript', 'Vite & Canvas 2D', 'NPDev (Java)', 'Python Ponte', 'Capacitor 6 (Android)'],
+        arch: 'Frontend offline-first em TypeScript + Canvas 2D (motor determinístico src/sim por seed, velocidades 1x/2x/5x, heatmap, inspector e ~655 testes Vitest) ↔ Backend do jogo em NPDev (:8200, REST/JWT, concepts Sim*, capabilities Java de score e alocação) ↔ Ponte Python (:8100, mapeamento declarativo mapa.json e diário JSONL, 98 testes offline) ↔ WmsOffice corporativo.',
+        decisions: 'Cinco políticas (AbcProximidade, FifoPrimeiraLivre, Consolidacao, CrossDocking e WmsReal com paridade testada entre Java e TS). Dois cenários embutidos: WH-A-PEQUENO (52 locais, 60 ordens) e WH-B-MEGA (1.448 locais, 400 ordens). Fórmula de score compartilhada com bônus de ocupação entre 75% e 88%.',
+        limits: 'Protótipo funcional ponta a ponta. O servidor recalcula a fórmula do score e valida referências do cenário, mas ainda não faz replay autoritativo antifraude da partida. APK Android debug construído com Capacitor 6, porém pendente de validação em aparelho físico e build de release. Arquivo LICENSE ainda não incluído.',
+        screens: [
+          {
+            title: '1. Políticas & Fórmula de Score',
+            caption: 'Turno 08:00–18:00 • WH-A (52 locais) & WH-B (1.448 locais) • Motor determinístico TS',
+            render: () => `
+              <div class="w-full max-w-2xl space-y-4 text-left text-xs">
+                <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+                  <div class="p-2.5 rounded-xl bg-slate-900 border border-orange-500/30"><div class="text-orange-300 font-bold">ABC Prox.</div><div class="text-[10px] text-slate-400 mt-0.5">Alto giro perto das docas</div></div>
+                  <div class="p-2.5 rounded-xl bg-slate-900 border border-slate-800"><div class="text-slate-200 font-bold">FIFO Livre</div><div class="text-[10px] text-slate-400 mt-0.5">1ª posição elegível</div></div>
+                  <div class="p-2.5 rounded-xl bg-slate-900 border border-slate-800"><div class="text-slate-200 font-bold">Consolidação</div><div class="text-[10px] text-slate-400 mt-0.5">Agrupa produto/lote</div></div>
+                  <div class="p-2.5 rounded-xl bg-slate-900 border border-slate-800"><div class="text-slate-200 font-bold">Cross-Dock</div><div class="text-[10px] text-slate-400 mt-0.5">Direto à expedição</div></div>
+                  <div class="p-2.5 rounded-xl bg-slate-900 border border-emerald-500/30"><div class="text-emerald-300 font-bold">WmsReal</div><div class="text-[10px] text-slate-400 mt-0.5">Regra Java (:8200)</div></div>
+                </div>
+                <div class="p-4 rounded-xl bg-[#050811] border border-slate-800 font-mono text-[11px] text-slate-300 space-y-1">
+                  <div class="text-orange-300 font-semibold">// Score compartilhado (TS src/sim/score.ts ↔ Java SimulacaoCapability)</div>
+                  <div>E = min(100, max(0, 100 - (P_dist + P_atraso + P_conflito)) + B_ocup)</div>
+                  <div class="text-slate-400">P_dist ≤ 35 • P_atraso ≤ 40 • P_conflito ≤ 15 • B_ocup = +5 se ocupação ∈ [75%, 88%]</div>
+                </div>
+              </div>`
+          },
+          {
+            title: '2. Ponte Bidirecional com WmsOffice',
+            caption: 'Jogo (:8200) ↔ backend/ponte (Python) ↔ WmsOffice Corporativo (:8100)',
+            render: () => `
+              <div class="w-full max-w-2xl grid grid-cols-1 sm:grid-cols-3 gap-3 text-left text-xs">
+                <div class="p-4 rounded-xl bg-slate-900 border border-orange-500/30 space-y-1.5">
+                  <div class="text-orange-300 font-bold font-mono">Canvas 2D + NPDev :8200</div>
+                  <p class="text-[11px] text-slate-300 leading-relaxed">Simula turno offline/online, grava rastro em SimEvento e calcula score/ranking.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-900 border border-blue-500/30 space-y-1.5">
+                  <div class="text-blue-300 font-bold font-mono">Ponte Python</div>
+                  <p class="text-[11px] text-slate-300 leading-relaxed">Tradutor puro (mapa.json) + executor REST com diário JSONL para retomar/desfazer.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-900 border border-emerald-500/30 space-y-1.5">
+                  <div class="text-emerald-300 font-bold font-mono">WmsOffice :8100</div>
+                  <p class="text-[11px] text-slate-300 leading-relaxed">Recebe armazém espelho com documentos reais ou exporta topologia como cenário.</p>
+                </div>
+              </div>`
+          }
+        ],
+        readme: `# WmsOffice: The Game\n\nJogo de simulação e estratégia logística em Canvas 2D onde decisões de armazenagem afetam recebimentos, separações, prazos (SLA) e eficiência do turno.\n\n## Políticas Operacionais\n- \`AbcProximidade\`, \`FifoPrimeiraLivre\`, \`Consolidacao\`, \`CrossDocking\` e \`WmsReal\` (consulta a regra Java do backend com fallback paritário em TypeScript).\n\n## Arquitetura\n- **Frontend:** TypeScript, Vite, Canvas 2D (motor determinístico offline-ready, heatmap, Capacitor 6 Android).\n- **Backend (:8200):** Aplicação NPDev independente (Java/Spring Boot, REST/JWT, concepts \`Sim*\`, capabilities de score e alocação).\n- **Ponte Corporativa:** Ferramenta Python (\`backend/ponte/\`) que traduz o rastro de partidas em documentos no WmsOffice corporativo (:8100) e importa armazéns reais como cenários jogáveis.\n\n## Desenvolvimento\n${FENCE}bash\nnpm ci\nnpm run dev\nnpm test\npython3 -m unittest discover -s backend/ponte/tests -p 'test_*.py'\n${FENCE}`
+      },
+      {
+        slug: 'nanosplit',
+        name: 'NanoSplit',
+        facetKey: 'engineering',
+        facetLabel: 'Java CLI • SQL Server (GeneXus/SSMS)',
+        accent: 'sky',
+        license: 'Java 8+ • v1.0.0 • MIT',
+        repoUrl: 'https://github.com/MarceloGiazzon/NanoSplit',
+        shortDesc: 'CLI Java em streaming que fatiou e executa dumps gigantes de SQL Server (10+ GB gerados por SSMS/GeneXus) preservando contexto T-SQL, checksums SHA-256 e retomada via JDBC ou sqlcmd.',
+        tagline: 'Divisão em streaming, contexto T-SQL preservado e execução retomável para dumps gigantes de SQL Server.',
+        ideaP1: 'Scripts SQL Server de 10+ GB com milhões de INSERTs gerados por SSMS ou GeneXus não abrem no editor e, se falharem no meio de um sqlcmd -i, deixam o operador sem saber o que foi aplicado nem onde retomar.',
+        ideaP2: 'O NanoSplit percorre o arquivo em streaming sem carregá-lo em memória, corta entre unidades SQL respeitando blocos e comentários, gera index.json com SHA-256, reaplica contexto de sessão (USE, SET IDENTITY_INSERT ON/OFF) entre partes e executa com progresso persistido em nanosplit-state.json.',
+        worldviewQuote: '“Ferramentas de engenharia confiáveis nascem de dores reais em produção: transformar um script monolítico de gigabytes em partes verificáveis e retomáveis.”',
+        stack: ['Java 8+', 'picocli', 'Microsoft JDBC', 'sqlcmd', 'Gson', 'SHA-256'],
+        arch: 'Fluxo de 6 comandos (init → split → verify → smoke → run → status). SqlScanner lê o dump em streaming identificando unidades DML/DDL, comentários e GO; ContextTracker preserva USE e SET IDENTITY_INSERT entre partes; transformações opcionais incluem renameFrom/To, idempotentDdl e skipPattern para grupos Windows.',
+        decisions: 'Seleção automática entre dois backends (db.driver=auto): JDBC retoma por instrução confirmada e, se um lote falha, faz rollback e reexecuta unidade a unidade para apontar o erro exato; sqlcmd alcança instâncias locais via Named Pipes/Shared Memory e envolve partes pureDml em transação com SET XACT_ABORT ON. 47 testes JUnit.',
+        limits: 'Voltado a dumps com padrões previsíveis — não é parser completo da gramática T-SQL. O comando smoke testa apenas a primeira e a última unidade de cada parte (amostral). idempotentDdl cobre apenas alguns CREATEs (não torna DML idempotente). Estado local não substitui backup nem reconciliação.',
+        screens: [
+          {
+            title: '1. Streaming Split (Saída Real)',
+            caption: 'demo_export.sql (47,8 MB • UTF-16LE • 200.012 instruções) dividido em 9 partes em 18,3s',
+            render: () => `
+              <div class="w-full max-w-2xl p-4 rounded-xl bg-[#050811] border border-sky-500/30 text-left font-mono text-[11px] space-y-1.5 overflow-x-auto">
+                <div class="text-sky-400">$ java -jar target/nanosplit.jar split</div>
+                <div class="text-slate-400">100.0%  47.8 MB / 47.8 MB | 199,994 statements | 9 part(s) | 18.3s elapsed</div>
+                <div class="text-slate-300">tables: dbo.OrderLine: 90,000 • dbo.Order: 60,000 • dbo.Customer: 40,000 • dbo.Product: 10,000</div>
+                <div class="text-emerald-400 pt-1">✓ part_00002.sql: reaplica USE [Demo] + SET IDENTITY_INSERT [dbo].[Customer] ON e fecha OFF no fim</div>
+                <div class="text-sky-400 pt-1">$ java -jar target/nanosplit.jar verify</div>
+                <div class="text-slate-300">All 9 part(s) verified (tamanho + SHA-256 conferidos contra index.json).</div>
+              </div>`
+          },
+          {
+            title: '2. Estratégias de Retomada',
+            caption: 'Comparativo real entre os backends JDBC e sqlcmd (db.driver=auto)',
+            render: () => `
+              <div class="w-full max-w-2xl grid grid-cols-1 sm:grid-cols-2 gap-3 text-left text-xs">
+                <div class="p-4 rounded-xl bg-slate-900 border border-sky-500/30 space-y-2">
+                  <div class="text-sky-300 font-bold font-mono">JDBC (db.driver=jdbc)</div>
+                  <p class="text-[11px] text-slate-300 leading-relaxed">Lotes configuráveis (commitEvery=1000). Em falha de lote, desfaz e reexecuta 1 a 1 para localizar exatamente a linha e retomar após o último commit.</p>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-900 border border-emerald-500/30 space-y-2">
+                  <div class="text-emerald-300 font-bold font-mono">sqlcmd (db.driver=sqlcmd)</div>
+                  <p class="text-[11px] text-slate-300 leading-relaxed">Conecta via Named Pipes/Shared Memory (ideal para SQLEXPRESS local). Partes pureDml rodam com SET XACT_ABORT ON em transação integral.</p>
+                </div>
+              </div>`
+          }
+        ],
+        readme: `# NanoSplit\n\nCLI Java que divide scripts SQL Server muito grandes (gerados por SSMS ou GeneXus) em partes menores e executáveis via streaming, cria \`index.json\` com SHA-256 e executa com progresso e retomada em \`nanosplit-state.json\`.\n\n## Fluxo de Comandos\n\`init\` → \`split\` → \`verify\` → \`smoke\` → \`run\` → \`status\`\n\n## Recursos\n- **Streaming:** lê dumps de múltiplos GB sem carregar o arquivo inteiro em memória.\n- **Contexto T-SQL (\`carryContext\`):** preserva e reaplica \`USE\` e \`SET IDENTITY_INSERT ... ON/OFF\` entre partes.\n- **Dois backends (\`db.driver=auto\`):** JDBC (retomada por instrução com fallback unitário em falha de lote) e \`sqlcmd\` (transação integral para partes \`pureDml\`).\n- **Transformações:** \`renameFrom/To\`, \`idempotentDdl\` e \`skipPattern\` para grupos Windows.\n\n## Compilação & Uso\n${FENCE}bash\nmvn package\njava -jar target/nanosplit.jar init\njava -jar target/nanosplit.jar split && java -jar target/nanosplit.jar verify\njava -jar target/nanosplit.jar smoke && java -jar target/nanosplit.jar run\n${FENCE}`
+      },
+      {
+        slug: 'scrapforai',
+        name: 'ScrapForAI',
+        facetKey: 'ai',
+        facetLabel: 'IA, Playwright QA & MCP Server',
+        accent: 'cyan',
+        license: 'TypeScript • Node 22+ • Local-First',
+        repoUrl: 'https://github.com/MarceloGiazzon/ScrapForAI',
+        shortDesc: 'Executor local-first de exploração Playwright para sites de dev/teste autorizados (allowlist estrita), com rotinas JSON validadas por Zod, redação de segredos, REST API, UI local e servidor MCP.',
+        tagline: 'Exploração Playwright com segurança por padrão, rotinas JSON auditáveis e ponte MCP para agentes de IA.',
+        ideaP1: 'Assistentes de IA raciocinam sobre código-fonte, mas frequentemente não conseguem verificar como a tela realmente se comportou. O ScrapForAI oferece um serviço local-first que abre um contexto limpo do Playwright, inspeciona o DOM ou executa passos declarativos em JSON e devolve evidências estruturadas.',
+        ideaP2: 'Não é um scraper genérico da web aberta: opera em loopback (127.0.0.1), exige chave API e allowlist explícita de origens autorizadas (ALLOWED_TARGET_ORIGINS), mascara credenciais automaticamente e mantém execução arbitrária de JS (evaluate/watch) desligada por padrão.',
+        worldviewQuote: '“Dar olhos a agentes de IA em aplicações de dev/QA exige fronteiras rígidas: rotinas JSON estritas, allowlist explícita e zero persistência oculta.”',
+        stack: ['Node 22+', 'TypeScript', 'Express 5', 'Playwright 1.60', 'Zod 4', 'MCP (stdio)'],
+        arch: 'API Express + Zod (contratos estritos com geração de JSON Schema) + runner Playwright (contexto limpo por job) + console web estático em /ui/ (History, Configuration, Status com cookie HttpOnly + CSRF) + ponte MCP stdio (inspect_dom read-only e run_exploration). Sem banco: histórico compacto em JSONL (90 dias / 5.000 runs) separado dos artefatos pesados (4h).',
+        decisions: 'Separação entre credentials (redigidas) e variables; allowlist validada na URL inicial, goto e navegações main-frame; empacotamento Docker Compose e instalador Windows (Inno Setup + ZIP portátil Complete/Light com Node e Chromium embutidos). 20 testes unitários passando + smoke tests.',
+        limits: 'Serviço local single-process e síncrono (não é fila distribuída). ALLOWED_RESOURCE_ORIGINS reporta tráfego externo inesperado mas não atua como firewall de saída; checagem SSRF baseada em resolução DNS segue como trabalho futuro. Metadados do pacote indicam v1.1.0 / UNLICENSED (licença a definir).',
+        screens: [
+          {
+            title: '1. Arquitetura Security-First (REST + MCP)',
+            caption: 'Loopback 127.0.0.1 • Zod Strict Routine • Fresh Playwright Context',
+            render: () => `
+              <div class="w-full max-w-2xl grid grid-cols-1 sm:grid-cols-2 gap-4 text-left font-mono text-xs">
+                <div class="p-4 rounded-xl bg-slate-900 border border-cyan-500/30 space-y-1.5">
+                  <div class="text-cyan-400 font-semibold">Interfaces &amp; Barreiras</div>
+                  <div class="text-slate-300 leading-relaxed">• MCP stdio: inspect_dom &amp; run_exploration<br>• REST API (Bearer Key ≥16 chars)<br>• Console Web /ui/ (HttpOnly + CSRF)<br>• ALLOW_EVALUATE=false por padrão</div>
+                </div>
+                <div class="p-4 rounded-xl bg-slate-900 border border-emerald-500/30 space-y-1.5">
+                  <div class="text-emerald-400 font-semibold">Allowlist &amp; Evidências</div>
+                  <div class="text-slate-300 leading-relaxed">✓ http://127.0.0.1:8080 (Allowlisted)<br><span class="text-rose-400">✕ public-target.com (400 Rejected)</span><br>• Redação de API key &amp; credentials<br>• JSONL (90d) + Artifacts/Trace (4h)</div>
+                </div>
+              </div>`
+          },
+          {
+            title: '2. Fluxo de Inspeção & Rotina JSON',
+            caption: 'inspect-dom → rotina declarativa (fill, click, assert, screenshot, extract)',
+            render: () => `
+              <div class="w-full max-w-2xl p-4 rounded-xl bg-[#050811] border border-slate-800 text-left font-mono text-[11px] text-slate-300 space-y-2">
+                <div class="text-cyan-400">1. POST /v1/explorations/inspect-dom  <span class="text-slate-500">// read-only: descobre forms e seletores</span></div>
+                <div class="text-emerald-400">2. POST /v1/explorations/run          <span class="text-slate-500">// contexto Playwright limpo, até 50 passos</span></div>
+                <div class="text-slate-400 pl-3">actions: goto • fill (valueFromCredential) • click • waitForResponse • assertVisible • screenshot • extractText</div>
+                <div class="text-amber-300">3. Retorno estruturado (200 pass / 500 fail com evidências + failedStepIndex)</div>
+              </div>`
+          }
+        ],
+        readme: `# ScrapForAI\n\nExecutor local-first de exploração Playwright voltado a agentes de IA e QA para **sites de desenvolvimento e teste autorizados**. Recebe uma rotina JSON validada por Zod, executa em contexto limpo do navegador, coleta evidências diagnósticas, redige segredos conhecidos e devolve resultado estruturado.\n\n## Fronteiras de Segurança\n- **Allowlist obrigatória:** \`ALLOWED_TARGET_ORIGINS\` restringe o alvo inicial, \`goto\` e navegações.\n- **Local-first:** loopback \`127.0.0.1\`, Bearer API key, console web com cookie \`HttpOnly; SameSite=Strict\` + CSRF.\n- **Sem JS arbitrário por padrão:** \`evaluate\` e \`watch\` desligados salvo \`ALLOW_EVALUATE=true\`.\n- **REST + MCP:** expõe \`inspect_dom\` (read-only) e \`run_exploration\` via MCP stdio sobre a mesma API local.\n\n## Stack\nNode.js 22+ • TypeScript ESM • Express 5 • Playwright 1.60 • Zod 4 • Docker Compose • Instalador Windows\n\n## Desenvolvimento\n${FENCE}bash\nnpm ci && cp .env.example .env\nnpx playwright install chromium\nnpm run dev\n${FENCE}`
+      }
+    ];
+
+    const TRANSLATIONS = {
+      pt: {
+        doc_title: 'Marcelo Giazzon — Especialista GeneXus | Desenvolvedor Sênior',
+        nav_role: 'Especialista GeneXus',
+        nav_about: 'Perfil',
+        nav_exp: 'Experiência',
+        nav_gx: 'Destaque GX',
+        nav_gh: 'Portfólio',
+        nav_edu: 'Formação',
+        hero_availability: 'Disponível para atuação híbrida (Caxias do Sul) ou remota • MEI, CLT ou PJ',
+        hero_location: 'Caxias do Sul, RS • Brasil',
+        hero_subtitle: 'Especialista GeneXus &amp; Desenvolvedor Sênior • ERP, SaaS &amp; Extensibilidade',
+        hero_p1: 'Especialista GeneXus com 25 anos de experiência em sistemas corporativos de missão crítica. Construo módulos de extensibilidade (User Controls, External Objects e Patterns), conduzo migrações de Knowledge Bases legadas para versões atuais e atuo como apoio técnico para resolver gargalos complexos que travam equipes.',
+        hero_p2: 'Entreguei em produção conectores de faturamento eletrônico (e-Factura / DGI), assinatura digital XML, plataformas SaaS multi-tenant, mais de 15 User Controls customizados e ERPs completos para indústria, transporte, logística (WMS), comércio exterior e setor financeiro.',
+        exp_title: 'Experiência Profissional',
+        exp_subtitle: 'Evolução de desenvolvedor ERP a especialista em extensibilidade, migrações e gargalos críticos no ecossistema GeneXus.',
+        exp1_sub: 'Montevidéu, Uruguai / Remoto • Especialista GeneXus &amp; Extensibilidade',
+        exp1_intro: 'Atuação sênior em consultoria referência no ecossistema GeneXus no Uruguai, liderando entregas técnicas críticas e sustentação evolutiva em quatro frentes:',
+        exp1_li1: '<strong class="font-semibold text-slate-800">Faturamento Eletrônico &amp; SaaS:</strong> evolução de plataformas multi-tenant e conformidade fiscal em produção no Uruguai.',
+        exp1_li2: '<strong class="font-semibold text-slate-800">Extensibilidade Web &amp; Mobile:</strong> componentes sob medida para superar limitações nativas do gerador.',
+        exp1_li3: '<strong class="font-semibold text-slate-800">Migrações de KBs Legadas:</strong> upgrades de sistemas corporativos para versões atuais do GeneXus preservando a operação em produção.',
+        exp1_li4: '<strong class="font-semibold text-slate-800">Outsourcing Técnico:</strong> apoio direto a equipes de clientes para destravar integrações sensíveis e gargalos críticos de performance.',
+        exp1_more_link: 'Ver detalhamento técnico e componentes em Realizações com GeneXus ↓',
+        exp2_sub: 'Porto Alegre, RS • Desenvolvedor GeneXus',
+        exp2_desc: 'Desenvolvimento, evolução e sustentação de sistemas ERP voltados ao comércio exterior, integrando rotinas aduaneiras, regulatórias e logísticas.',
+        exp3_sub: 'São Paulo, SP • Desenvolvedor Sênior GeneXus',
+        exp3_desc: 'Concepção e desenvolvimento de sistema WMS (Warehouse Management System) para gestão de armazéns, endereçamento, picking, inventário e rastreabilidade logística.',
+        exp4_sub: 'Porto Alegre, RS • Analista Desenvolvedor GeneXus',
+        exp4_desc: 'Análise e desenvolvimento de sistemas corporativos no setor financeiro e de crédito, atuando em fluxos transacionais de missão crítica.',
+        exp5_badge: '9 anos de casa',
+        exp5_sub: 'Caxias do Sul, RS • Desenvolvedor GeneXus (ERP Corporativo)',
+        exp5_desc: 'Nove anos construindo e evoluindo ERPs para indústrias, cooperativas e empresas de transporte de cargas e passageiros na Serra Gaúcha, com base sólida em regras de negócio, processos fiscais, faturamento e estoque.',
+        gx_title: 'Realizações com GeneXus',
+        gx_subtitle: 'Detalhamento técnico das migrações, consultoria em pontos críticos, módulos e componentes entregues em produção.',
+        gx5_cat: 'Migrações &amp; Evolução',
+        gx5_tag: 'Upgrade &amp; Legado',
+        gx5_title: 'Migrações para Versões Recentes do GeneXus',
+        gx5_desc: 'Ampla experiência conduzindo migrações de Knowledge Bases legadas para versões atuais do GeneXus, tratando quebras de compatibilidade, atualização de Patterns e User Controls, revisão de geradores, bancos de dados e continuidade operacional em produção.',
+        gx6_cat: 'Outsourcing &amp; Consultoria',
+        gx6_tag: 'Missão Crítica',
+        gx6_title: 'Apoio Especializado em Pontos Críticos &amp; Complexos',
+        gx6_desc: 'Atuação recorrente em modelo de outsourcing técnico para equipes de terceiros, destravando gargalos complexos, integrações sensíveis, problemas de arquitetura/performance e entregas estratégicas que exigem domínio profundo da plataforma GeneXus.',
+        gx1_tag: 'Segurança &amp; Core',
+        gx1_title: 'Criptografia, Assinatura Digital &amp; Integrações',
+        gx1_desc: 'Biblioteca de External Objects para estender o GeneXus em cenários críticos: SOAP mTLS, WS-Security Handler, XML Signature Utils, Certificate Utils, impressão direta em PDF, geração de Machine Fingerprint, Thread Local Storage e WSDL estático.',
+        gx2_cat: 'Módulos GeneXus',
+        gx2_title: 'Faturamento Eletrônico, Autenticação &amp; Mensageria',
+        gx2_desc: 'Arquitetura e manutenção de módulos reutilizáveis em GeneXus: Conector DGI e Intercâmbio entre Emissores (e-Factura), OAuth Consumer &amp; Service, Cloud Tasks assíncronas, integração com WhatsApp Business API e Synchronize KB by Hash.',
+        gx3_title: 'Componentes de Interface &amp; Grids Corporativos',
+        gx3_desc: 'Criação de mais de 15 User Controls customizados e extensão de <code class="text-xs bg-slate-100 px-1 py-0.5 rounded">gxgral.js</code>: Grid Fixed Columns/Title, Grid Paging, Point of Sale (PDV), Smart Menus, Input Auto Complete, Camera Scan, Screenshotter, User Tree e Responsive Layout.',
+        gx4_tag: 'Mobilidade',
+        gx4_title: 'Extensões Nativas Android &amp; Comunicação Bluetooth',
+        gx4_desc: 'Desenvolvimento de extensões nativas Android integradas a aplicações GeneXus para operação em campo e logística: Bluetooth Print (impressoras térmicas), Bluetooth Serial &amp; Low Energy (BLE) Receiver e assinatura XML nativa em dispositivos móveis.',
+        port_eyebrow: 'Projetos Open Source Autorais',
+        port_title: 'Ferramentas, Simuladores e Protótipos',
+        port_collapsed_desc: 'Projetos autorais e open-source que demonstram flexibilidade técnica e interesses multifacetados — de plataformas MDA (Model-Driven Architecture), dados sintéticos em Python e infraestrutura para agentes de IA em Rust/TypeScript a estatística causal, música e simulação logística.',
+        port_toggle_expand: 'Expandir Portfólio (8 projetos)',
+        port_toggle_collapse: 'Recolher Portfólio',
+        edu_title: 'Formação Acadêmica',
+        edu2_tag: 'Graduação',
+        edu2_title: 'Comunicação Social — Publicidade e Propaganda',
+        edu3_tag: 'Formação Técnica',
+        edu3_title: 'Técnico em Desenvolvimento de Sistemas',
+        edu4_tag: 'Intercâmbio &amp; Idiomas',
+        edu4_title: 'Curso Intensivo de Língua Inglesa',
+        lang_title: 'Idiomas',
+        lang_pt: 'Português',
+        lang_pt_level: 'Nativo',
+        lang_es: 'Espanhol',
+        lang_es_level: 'Fluente (10+ anos no Uruguai)',
+        lang_en: 'Inglês',
+        lang_en_level: 'Avançado / Técnico',
+        avail_box_title: 'Disponibilidade',
+        avail_box_desc: 'Atuação híbrida em Caxias do Sul / Serra Gaúcha, ou 100% Remoto para projetos no Brasil e exterior (MEI, CLT ou PJ).',
+        footer_role: 'Especialista GeneXus &amp; Desenvolvimento de Software',
+        toast_copied: 'E-mail copiado para a área de transferência!'
+      },
+      es: {
+        doc_title: 'Marcelo Giazzon — Especialista GeneXus | Desarrollador Senior',
+        nav_role: 'Especialista GeneXus',
+        nav_about: 'Perfil',
+        nav_exp: 'Experiencia',
+        nav_gx: 'Destacados GX',
+        nav_gh: 'Portafolio',
+        nav_edu: 'Formación',
+        hero_availability: 'Disponible para modalidad híbrida (Caxias do Sul) o remota • MEI, CLT o PJ',
+        hero_location: 'Caxias do Sul, RS • Brasil',
+        hero_subtitle: 'Especialista GeneXus y Desarrollador Senior • ERP, SaaS y Extensibilidad',
+        hero_p1: 'Especialista GeneXus con 25 años de experiencia en sistemas corporativos de misión crítica. Construyo módulos de extensibilidad (User Controls, External Objects y Patterns), lidero migraciones de Knowledge Bases legadas hacia versiones actuales y actúo como soporte técnico para resolver cuellos de botella complejos que bloquean equipos.',
+        hero_p2: 'He entregado en producción conectores de facturación electrónica (e-Factura / DGI), firma digital XML, plataformas SaaS multi-tenant, más de 15 User Controls a medida y sistemas ERP completos para industria, transporte, logística (WMS), comercio exterior y sector financiero.',
+        exp_title: 'Experiencia Profesional',
+        exp_subtitle: 'Evolución de desarrollador ERP a especialista en extensibilidad, migraciones y puntos críticos en el ecosistema GeneXus.',
+        exp1_sub: 'Montevideo, Uruguay / Remoto • Especialista GeneXus y Extensibilidad',
+        exp1_intro: 'Rol senior en consultora referente del ecosistema GeneXus en Uruguay, liderando entregas técnicas críticas y evolución continua en cuatro frentes:',
+        exp1_li1: '<strong class="font-semibold text-slate-800">Facturación Electrónica y SaaS:</strong> evolución de plataformas multi-tenant y cumplimiento fiscal en producción en Uruguay.',
+        exp1_li2: '<strong class="font-semibold text-slate-800">Extensibilidad Web y Mobile:</strong> componentes a medida para superar limitaciones nativas del generador.',
+        exp1_li3: '<strong class="font-semibold text-slate-800">Migraciones de KBs Legadas:</strong> upgrades de sistemas corporativos hacia versiones actuales de GeneXus preservando la operación.',
+        exp1_li4: '<strong class="font-semibold text-slate-800">Outsourcing Técnico:</strong> apoyo directo a equipos de clientes para destrabar integraciones sensibles y cuellos de botella críticos.',
+        exp1_more_link: 'Ver detalle técnico y componentes en Logros con GeneXus ↓',
+        exp2_sub: 'Porto Alegre, RS • Desarrollador GeneXus',
+        exp2_desc: 'Desarrollo, evolución y mantenimiento de sistemas ERP de comercio exterior, integrando procesos aduaneros, regulatorios y logísticos.',
+        exp3_sub: 'São Paulo, SP • Desarrollador Senior GeneXus',
+        exp3_desc: 'Concepción y desarrollo de sistema WMS (Warehouse Management System) para gestión de almacenes, ubicaciones, picking, inventario y trazabilidad logística.',
+        exp4_sub: 'Porto Alegre, RS • Analista Desarrollador GeneXus',
+        exp4_desc: 'Análisis y desarrollo de sistemas corporativos en el sector financiero y crediticio, trabajando en flujos transaccionales de misión crítica.',
+        exp5_badge: '9 años de trayectoria',
+        exp5_sub: 'Caxias do Sul, RS • Desarrollador GeneXus (ERP Corporativo)',
+        exp5_desc: 'Nueve años construyendo y evolucionando sistemas ERP para industrias, cooperativas y empresas de transporte en la Serra Gaúcha, con base sólida en reglas de negocio, procesos fiscales, facturación e inventario.',
+        gx_title: 'Logros con GeneXus',
+        gx_subtitle: 'Detalle técnico de migraciones, consultoría en puntos críticos, módulos y componentes entregados en producción.',
+        gx5_cat: 'Migraciones y Evolución',
+        gx5_tag: 'Upgrade y Legado',
+        gx5_title: 'Migraciones a Versiones Recientes de GeneXus',
+        gx5_desc: 'Amplia experiencia liderando migraciones de Knowledge Bases legadas hacia versiones actuales de GeneXus, resolviendo cambios de compatibilidad, actualización de Patterns y User Controls, revisión de generadores, bases de datos y continuidad operativa.',
+        gx6_cat: 'Outsourcing y Consultoría',
+        gx6_tag: 'Misión Crítica',
+        gx6_title: 'Apoyo Especializado en Puntos Críticos y Complejos',
+        gx6_desc: 'Trabajo recurrente bajo modalidad de outsourcing técnico para equipos de terceros, destrabando cuellos de botella complejos, integraciones sensibles, problemas de arquitectura/rendimiento y entregas estratégicas que exigen dominio profundo de GeneXus.',
+        gx1_tag: 'Seguridad y Core',
+        gx1_title: 'Criptografía, Firma Digital e Integraciones',
+        gx1_desc: 'Biblioteca de External Objects para extender GeneXus en escenarios críticos: SOAP mTLS, WS-Security Handler, XML Signature Utils, Certificate Utils, impresión directa en PDF, generación de Machine Fingerprint, Thread Local Storage y WSDL estático.',
+        gx2_cat: 'Módulos GeneXus',
+        gx2_title: 'Facturación Electrónica, Autenticación y Mensajería',
+        gx2_desc: 'Arquitectura y mantenimiento de módulos reutilizables en GeneXus: Conector DGI e Intercambio entre Emisores (e-Factura), OAuth Consumer &amp; Service, Cloud Tasks asíncronas, integración con WhatsApp Business API y Synchronize KB by Hash.',
+        gx3_title: 'Componentes de Interfaz y Grids Corporativos',
+        gx3_desc: 'Creación de más de 15 User Controls personalizados y extensión de <code class="text-xs bg-slate-100 px-1 py-0.5 rounded">gxgral.js</code>: Grid Fixed Columns/Title, Grid Paging, Point of Sale (POS), Smart Menus, Input Auto Complete, Camera Scan, Screenshotter, User Tree y Responsive Layout.',
+        gx4_tag: 'Movilidad',
+        gx4_title: 'Extensiones Nativas Android y Comunicación Bluetooth',
+        gx4_desc: 'Desarrollo de extensiones nativas Android integradas a aplicaciones GeneXus para operación en campo y logística: Bluetooth Print (impresoras térmicas), Bluetooth Serial &amp; Low Energy (BLE) Receiver y firma XML nativa en dispositivos móviles.',
+        port_eyebrow: 'Proyectos Open Source Autorales',
+        port_title: 'Herramientas, Simuladores y Prototipos',
+        port_collapsed_desc: 'Proyectos autorales y open-source que expresan flexibilidad técnica e intereses multifacéticos — desde plataformas MDA (Model-Driven Architecture), datos sintéticos en Python e infraestructura para agentes de IA en Rust/TypeScript hasta estadística causal, música y simulación logística.',
+        port_toggle_expand: 'Expandir Portafolio (8 proyectos)',
+        port_toggle_collapse: 'Contraer Portafolio',
+        edu_title: 'Formación Académica',
+        edu2_tag: 'Grado Universitario',
+        edu2_title: 'Comunicación Social — Publicidad y Propaganda',
+        edu3_tag: 'Formación Técnica',
+        edu3_title: 'Técnico en Desarrollo de Sistemas',
+        edu4_tag: 'Intercambio e Idiomas',
+        edu4_title: 'Curso Intensivo de Lengua Inglesa',
+        lang_title: 'Idiomas',
+        lang_pt: 'Portugués',
+        lang_pt_level: 'Nativo',
+        lang_es: 'Español',
+        lang_es_level: 'Fluido (10+ años en Uruguay)',
+        lang_en: 'Inglés',
+        lang_en_level: 'Avanzado / Técnico',
+        avail_box_title: 'Disponibilidad',
+        avail_box_desc: 'Modalidad híbrida en Caxias do Sul / Serra Gaúcha, o 100% Remota para proyectos en Brasil y el exterior (MEI, CLT o PJ).',
+        footer_role: 'Especialista GeneXus y Desarrollo de Software',
+        toast_copied: '¡Correo electrónico copiado al portapapeles!'
+      },
+      en: {
+        doc_title: 'Marcelo Giazzon — GeneXus Specialist | Senior Developer',
+        nav_role: 'GeneXus Specialist',
+        nav_about: 'Profile',
+        nav_exp: 'Experience',
+        nav_gx: 'GX Highlights',
+        nav_gh: 'Portfolio',
+        nav_edu: 'Education',
+        hero_availability: 'Available for hybrid (Caxias do Sul) or remote work • MEI, CLT, or B2B (PJ)',
+        hero_location: 'Caxias do Sul, RS • Brazil',
+        hero_subtitle: 'GeneXus Specialist &amp; Senior Developer • ERP, SaaS &amp; Extensibility',
+        hero_p1: 'GeneXus Specialist with 25 years of experience building mission-critical enterprise systems. I build extensibility modules (User Controls, External Objects, and Patterns), lead legacy Knowledge Base upgrades to current versions, and step in to resolve complex technical bottlenecks blocking teams.',
+        hero_p2: 'Delivered production electronic invoicing connectors (e-Factura / DGI), XML digital signatures, multi-tenant SaaS platforms, 15+ custom User Controls, and full ERP systems for manufacturing, transportation, warehouse logistics (WMS), foreign trade, and financial services.',
+        exp_title: 'Professional Experience',
+        exp_subtitle: 'Progression from ERP developer to specialist in GeneXus extensibility, version upgrades, and mission-critical troubleshooting.',
+        exp1_sub: 'Montevideo, Uruguay / Remote • GeneXus &amp; Extensibility Specialist',
+        exp1_intro: 'Senior role at a leading GeneXus consultancy in Uruguay, leading critical technical deliveries and ongoing evolution across four fronts:',
+        exp1_li1: '<strong class="font-semibold text-slate-800">Electronic Invoicing &amp; SaaS:</strong> evolution of multi-tenant platforms and production tax compliance in Uruguay.',
+        exp1_li2: '<strong class="font-semibold text-slate-800">Web &amp; Mobile Extensibility:</strong> custom components overcoming native generator limitations.',
+        exp1_li3: '<strong class="font-semibold text-slate-800">Legacy KB Migrations:</strong> upgrades of enterprise systems to modern GeneXus versions while preserving production continuity.',
+        exp1_li4: '<strong class="font-semibold text-slate-800">Technical Outsourcing:</strong> direct support for client teams to unblock sensitive integrations and critical performance bottlenecks.',
+        exp1_more_link: 'See full technical breakdown and components in GeneXus Achievements ↓',
+        exp2_sub: 'Porto Alegre, RS • GeneXus Developer',
+        exp2_desc: 'Development, evolution, and maintenance of foreign trade ERP systems, integrating customs, regulatory, and logistics workflows.',
+        exp3_sub: 'São Paulo, SP • Senior GeneXus Developer',
+        exp3_desc: 'Design and development of a Warehouse Management System (WMS) covering warehouse operations, slotting, picking, inventory, and logistics traceability.',
+        exp4_sub: 'Porto Alegre, RS • GeneXus Systems Analyst &amp; Developer',
+        exp4_desc: 'Analysis and development of enterprise systems in the financial and credit sector, working on mission-critical transactional workflows.',
+        exp5_badge: '9 years tenure',
+        exp5_sub: 'Caxias do Sul, RS • GeneXus Developer (Enterprise ERP)',
+        exp5_desc: 'Nine years building and evolving ERP systems for manufacturers, cooperatives, and transportation companies in Southern Brazil, with deep grounding in business rules, tax workflows, invoicing, and inventory.',
+        gx_title: 'GeneXus Achievements',
+        gx_subtitle: 'Technical breakdown of version upgrades, critical troubleshooting, modules, and components delivered in production.',
+        gx5_cat: 'Migrations &amp; Upgrades',
+        gx5_tag: 'Upgrade &amp; Legacy',
+        gx5_title: 'Upgrades to Recent GeneXus Versions',
+        gx5_desc: 'Extensive hands-on experience leading migrations of legacy Knowledge Bases to recent GeneXus versions, handling breaking changes, Patterns and User Controls updates, generator/database adjustments, and smooth production continuity.',
+        gx6_cat: 'Outsourcing &amp; Consulting',
+        gx6_tag: 'Mission-Critical',
+        gx6_title: 'Specialized Support on Critical &amp; Complex Bottlenecks',
+        gx6_desc: 'Ongoing work as a technical outsourcing specialist for third-party teams, unblocking complex bottlenecks, sensitive integrations, architecture/performance issues, and strategic deliverables requiring deep GeneXus mastery.',
+        gx1_tag: 'Security &amp; Core',
+        gx1_title: 'Cryptography, Digital Signatures &amp; Integrations',
+        gx1_desc: 'External Objects library extending GeneXus for mission-critical scenarios: SOAP mTLS, WS-Security Handler, XML Signature Utils, Certificate Utils, direct PDF printing, Machine Fingerprint generation, Thread Local Storage, and static WSDL handling.',
+        gx2_cat: 'GeneXus Modules',
+        gx2_title: 'Electronic Invoicing, Authentication &amp; Messaging',
+        gx2_desc: 'Architecture and maintenance of reusable GeneXus modules: DGI Connector &amp; Issuer Exchange (e-Factura), OAuth Consumer &amp; Service, asynchronous Cloud Tasks, WhatsApp Business API integration, and Synchronize KB by Hash.',
+        gx3_title: 'UI Components &amp; Enterprise Grids',
+        gx3_desc: 'Creation of 15+ custom User Controls and <code class="text-xs bg-slate-100 px-1 py-0.5 rounded">gxgral.js</code> extensions: Grid Fixed Columns/Title, Grid Paging, Point of Sale (POS), Smart Menus, Input Auto Complete, Camera Scan, Screenshotter, User Tree, and Responsive Layout.',
+        gx4_tag: 'Mobility',
+        gx4_title: 'Native Android Extensions &amp; Bluetooth Communication',
+        gx4_desc: 'Development of native Android extensions integrated with GeneXus apps for field and warehouse operations: Bluetooth Print (thermal printers), Bluetooth Serial &amp; Low Energy (BLE) Receiver, and native mobile XML signing.',
+        port_eyebrow: 'Authorial Open-Source Projects',
+        port_title: 'Tools, Simulators & Prototypes',
+        port_collapsed_desc: 'Authorial and open-source projects expressing technical versatility and multifaceted interests — from MDA (Model-Driven Architecture) platforms, Python synthetic data generators, and Rust/TypeScript AI agent tooling to causal statistics, music, and logistics simulation.',
+        port_toggle_expand: 'Expand Portfolio (8 projects)',
+        port_toggle_collapse: 'Collapse Portfolio',
+        edu_title: 'Education',
+        edu2_tag: "Bachelor's Degree",
+        edu2_title: 'Social Communication — Advertising',
+        edu3_tag: 'Technical Degree',
+        edu3_title: 'Technical Course in Systems Development',
+        edu4_tag: 'Exchange & Language',
+        edu4_title: 'Intensive English Language Course',
+        lang_title: 'Languages',
+        lang_pt: 'Portuguese',
+        lang_pt_level: 'Native',
+        lang_es: 'Spanish',
+        lang_es_level: 'Fluent (10+ years in Uruguay)',
+        lang_en: 'English',
+        lang_en_level: 'Advanced / Technical',
+        avail_box_title: 'Availability',
+        avail_box_desc: 'Hybrid work in Caxias do Sul / Serra Gaúcha, or 100% Remote for projects in Brazil and abroad (MEI, CLT, or B2B/PJ).',
+        footer_role: 'GeneXus Specialist &amp; Software Development',
+        toast_copied: 'Email copied to clipboard!'
+      }
+    };
+
+    let currentLang = 'pt';
+    let isPortfolioExpanded = false;
+    let activeProject = null;
+    let activeScreenIndex = 0;
+    let currentFilter = 'all';
+    let toastTimeout = null;
+
+    const ACCENT_STYLES = {
+      blue: { badge: 'bg-blue-500/15 text-blue-300 border-blue-500/30', dot: 'bg-blue-400', bar: 'from-blue-500 to-sky-400', link: 'text-blue-300 group-hover:text-blue-200' },
+      emerald: { badge: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30', dot: 'bg-emerald-400', bar: 'from-emerald-500 to-teal-400', link: 'text-emerald-300 group-hover:text-emerald-200' },
+      cyan: { badge: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30', dot: 'bg-cyan-400', bar: 'from-cyan-500 to-blue-400', link: 'text-cyan-300 group-hover:text-cyan-200' },
+      indigo: { badge: 'bg-indigo-500/15 text-indigo-300 border-indigo-500/30', dot: 'bg-indigo-400', bar: 'from-indigo-500 to-blue-400', link: 'text-indigo-300 group-hover:text-indigo-200' },
+      teal: { badge: 'bg-teal-500/15 text-teal-300 border-teal-500/30', dot: 'bg-teal-400', bar: 'from-teal-500 to-emerald-400', link: 'text-teal-300 group-hover:text-teal-200' },
+      amber: { badge: 'bg-amber-500/15 text-amber-300 border-amber-500/30', dot: 'bg-amber-400', bar: 'from-amber-500 to-orange-400', link: 'text-amber-300 group-hover:text-amber-200' },
+      purple: { badge: 'bg-purple-500/15 text-purple-300 border-purple-500/30', dot: 'bg-purple-400', bar: 'from-purple-500 to-fuchsia-400', link: 'text-purple-300 group-hover:text-purple-200' },
+      sky: { badge: 'bg-sky-500/15 text-sky-300 border-sky-500/30', dot: 'bg-sky-400', bar: 'from-sky-500 to-cyan-400', link: 'text-sky-300 group-hover:text-sky-200' },
+      orange: { badge: 'bg-orange-500/15 text-orange-300 border-orange-500/30', dot: 'bg-orange-400', bar: 'from-orange-500 to-amber-400', link: 'text-orange-300 group-hover:text-orange-200' }
+    };
+
+    function setLanguage(lang) {
+      if (!TRANSLATIONS[lang]) return;
+      currentLang = lang;
+      document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+
+      const dict = TRANSLATIONS[lang];
+      if (dict.doc_title) {
+        document.title = dict.doc_title;
+      }
+
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) {
+          el.innerHTML = dict[key];
+        }
+      });
+
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        const isActive = btn.getAttribute('data-lang-btn') === lang;
+        if (isActive) {
+          btn.classList.add('bg-white', 'text-slate-900', 'shadow-sm');
+          btn.classList.remove('text-slate-600', 'hover:text-slate-900');
+        } else {
+          btn.classList.remove('bg-white', 'text-slate-900', 'shadow-sm');
+          btn.classList.add('text-slate-600', 'hover:text-slate-900');
+        }
+      });
+
+      syncPortfolioToggleUI();
+    }
+
+    function syncPortfolioToggleUI() {
+      const wrapper = document.getElementById('portfolio-collapsible');
+      const btn = document.getElementById('portfolio-toggle-btn');
+      const label = document.getElementById('portfolio-toggle-label');
+      const icon = document.getElementById('portfolio-toggle-icon');
+      if (!wrapper || !btn || !label || !icon) return;
+
+      const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.pt;
+      if (isPortfolioExpanded) {
+        wrapper.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+        label.textContent = dict.port_toggle_collapse;
+        icon.classList.add('rotate-180');
+      } else {
+        wrapper.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+        label.textContent = dict.port_toggle_expand;
+        icon.classList.remove('rotate-180');
+      }
+    }
+
+    function togglePortfolioSection() {
+      isPortfolioExpanded = !isPortfolioExpanded;
+      syncPortfolioToggleUI();
+    }
+
+    function expandPortfolioSection() {
+      if (!isPortfolioExpanded) {
+        isPortfolioExpanded = true;
+        syncPortfolioToggleUI();
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const toastMsg = document.getElementById('toast-message');
+      if (!toast || !toastMsg) return;
+
+      toastMsg.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 2600);
+    }
+
+    function copyEmail() {
+      const dict = TRANSLATIONS[currentLang] || TRANSLATIONS.pt;
+      copyTextToClipboard('marcelo.giazzon@gmail.com', dict.toast_copied);
+    }
+
+    function renderProjectsGrid(filter = 'all') {
+      const grid = document.getElementById('projects-grid');
+      if (!grid) return;
+
+      currentFilter = filter;
+      const items = filter === 'all'
+        ? PROJECTS_DATA
+        : PROJECTS_DATA.filter((project) => project.facetKey === filter);
+
+      grid.innerHTML = items.map((project) => {
+        const theme = ACCENT_STYLES[project.accent] || ACCENT_STYLES.blue;
+        const stackHtml = project.stack
+          .slice(0, 3)
+          .map((tech) => `<span class="px-2 py-0.5 rounded-md bg-slate-800/90 border border-slate-700/70 text-[11px] font-medium text-slate-300">${tech}</span>`)
+          .join('');
+
+        return `
+          <article onclick="openProjectModal('${project.slug}')" class="studio-card group rounded-2xl p-5 flex flex-col justify-between gap-4 cursor-pointer relative overflow-hidden print-avoid-break">
+            <div class="absolute inset-x-0 top-0 h-0.5 bg-gradient-to-r ${theme.bar} opacity-75 group-hover:opacity-100 transition-opacity no-print"></div>
+            <div class="space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${theme.badge}">
+                  <span class="w-1.5 h-1.5 rounded-full ${theme.dot}"></span>
+                  ${project.facetLabel}
+                </span>
+              </div>
+              <div>
+                <h3 class="font-display text-lg font-bold text-white group-hover:text-blue-200 transition-colors">${project.name}</h3>
+                <p class="mt-1.5 text-xs sm:text-[13px] text-slate-300 leading-relaxed">${project.shortDesc}</p>
+              </div>
+            </div>
+
+            <div class="space-y-3 pt-2 border-t border-slate-800/80">
+              <div class="flex flex-wrap gap-1.5">${stackHtml}</div>
+              <div class="flex items-center justify-between text-xs font-semibold no-print">
+                <span class="inline-flex items-center gap-1 transition-colors ${theme.link}">
+                  <span>Explorar projeto</span>
+                  <svg width="14" height="14" class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </span>
+                <a href="${project.repoUrl}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" class="text-slate-400 hover:text-white transition-colors" title="Abrir repositório no GitHub">
+                  GitHub ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function filterProjects(filter) {
+      renderProjectsGrid(filter);
+
+      document.querySelectorAll('.facet-btn').forEach((btn) => {
+        const isActive = btn.getAttribute('data-filter') === filter;
+        if (isActive) {
+          btn.className = 'facet-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all bg-blue-600 text-white shadow-sm';
+        } else {
+          btn.className = 'facet-btn px-3.5 py-1.5 rounded-xl text-xs font-semibold transition-all bg-slate-800/80 text-slate-300 hover:bg-slate-800 hover:text-white border border-slate-700/70';
+        }
+      });
+    }
+
+    function openProjectModal(slug, updateHash = true) {
+      const project = PROJECTS_DATA.find((item) => item.slug === slug || (item.aliases && item.aliases.includes(slug)));
+      const modal = document.getElementById('project-modal');
+      if (!project || !modal) return;
+
+      activeProject = project;
+      activeScreenIndex = 0;
+
+      const theme = ACCENT_STYLES[project.accent] || ACCENT_STYLES.blue;
+      const facetBadge = document.getElementById('modal-facet-badge');
+      facetBadge.className = `px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider border ${theme.badge}`;
+      facetBadge.textContent = project.facetLabel;
+
+      const statusBadge = document.getElementById('modal-status-badge');
+      statusBadge.textContent = project.license || 'Repositório Público';
+      statusBadge.className = 'px-2.5 py-1 rounded-full text-xs font-medium bg-emerald-500/10 text-emerald-300 border border-emerald-500/20';
+
+      document.getElementById('modal-project-title').textContent = project.name;
+      document.getElementById('modal-project-tagline').textContent = project.tagline;
+      document.getElementById('modal-idea-p1').textContent = project.ideaP1;
+      document.getElementById('modal-idea-p2').textContent = project.ideaP2;
+      document.getElementById('modal-worldview-quote').textContent = project.worldviewQuote;
+      document.getElementById('modal-github-url').href = project.repoUrl;
+
+      document.getElementById('modal-stack-pills').innerHTML = project.stack
+        .map((tech) => `<span class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 text-xs font-medium text-slate-200">${tech}</span>`)
+        .join('');
+
+      document.getElementById('modal-tech-arch').textContent = project.arch;
+      document.getElementById('modal-tech-decisions').textContent = project.decisions;
+      document.getElementById('modal-tech-limits').textContent = project.limits;
+      document.getElementById('modal-readme-code').textContent = project.readme;
+
+      renderModalScreen(0);
+      switchTechTab('arch');
+
+      modal.classList.remove('hidden');
+      modal.scrollTop = 0;
+      document.body.style.overflow = 'hidden';
+
+      if (updateHash) {
+        try {
+          history.replaceState(null, '', `#projeto/${project.slug}`);
+        } catch (err) {}
+      }
+    }
+
+    function renderModalScreen(index) {
+      if (!activeProject || !activeProject.screens[index]) return;
+      activeScreenIndex = index;
+      const screen = activeProject.screens[index];
+
+      document.getElementById('modal-screen-caption').textContent = screen.caption;
+      document.getElementById('modal-screen-canvas').innerHTML = screen.render();
+      if (typeof screen.onRender === 'function') {
+        screen.onRender();
+      }
+
+      const tabsEl = document.getElementById('modal-screen-tabs');
+      tabsEl.innerHTML = activeProject.screens
+        .map((sc, idx) => {
+          const activeClass = idx === index
+            ? 'bg-blue-600 text-white border-blue-500'
+            : 'bg-slate-900 text-slate-400 hover:text-white border-slate-800';
+          return `<button type="button" onclick="renderModalScreen(${idx})" class="px-2.5 py-1 rounded-lg text-xs font-medium border transition-colors ${activeClass}">${sc.title}</button>`;
+        })
+        .join('');
+    }
+
+    function switchTechTab(tab) {
+      const archPanel = document.getElementById('tech-panel-arch');
+      const readmePanel = document.getElementById('tech-panel-readme');
+      const archBtn = document.getElementById('tab-btn-arch');
+      const readmeBtn = document.getElementById('tab-btn-readme');
+
+      if (tab === 'readme') {
+        archPanel.classList.add('hidden');
+        readmePanel.classList.remove('hidden');
+        readmeBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition-colors';
+        archBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition-colors';
+      } else {
+        readmePanel.classList.add('hidden');
+        archPanel.classList.remove('hidden');
+        archBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-white transition-colors';
+        readmeBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-400 hover:text-white transition-colors';
+      }
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      document.body.style.overflow = '';
+      activeProject = null;
+      try {
+        history.replaceState(null, '', '#projetos');
+      } catch (err) {}
+    }
+
+    function copyTextToClipboard(text, feedbackMessage) {
+      const tempTextarea = document.createElement('textarea');
+      tempTextarea.value = text;
+      document.body.appendChild(tempTextarea);
+      tempTextarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(feedbackMessage);
+      } catch (err) {
+        showToast(feedbackMessage);
+      }
+      document.body.removeChild(tempTextarea);
+    }
+
+    function copyReadmeMarkdown() {
+      if (!activeProject) return;
+      copyTextToClipboard(activeProject.readme, `README.md de ${activeProject.name} copiado!`);
+    }
+
+    function copyProjectLink() {
+      if (!activeProject) return;
+      const baseUrl = window.location.href.split('#')[0];
+      copyTextToClipboard(`${baseUrl}#projeto/${activeProject.slug}`, `Link direto para ${activeProject.name} copiado!`);
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && activeProject) {
+        closeProjectModal();
+      }
+    });
+
+    const projectModalEl = document.getElementById('project-modal');
+    if (projectModalEl) {
+      projectModalEl.addEventListener('click', (e) => {
+        if (e.target === projectModalEl) {
+          closeProjectModal();
+        }
+      });
+    }
+
+    // Inicialização da grade e leitura de rota direta (#projeto/slug)
+    renderProjectsGrid('all');
+    (function handleInitialRoute() {
+      const hash = window.location.hash || '';
+      if (hash.startsWith('#projeto/')) {
+        expandPortfolioSection();
+        const slug = hash.replace('#projeto/', '').trim();
+        openProjectModal(slug, false);
+      } else if (hash === '#projetos') {
+        expandPortfolioSection();
+      }
+    })();
+  </script>
 </body>
 </html>
